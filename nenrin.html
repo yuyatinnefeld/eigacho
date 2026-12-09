@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年輪 · 映画帳</title>
+<meta name="description" content="一年をひとまわりの年輪にして、観た映画を季節の位置に残す。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-doc="rings.doc">
+<main class="page">
+  <nav class="nav" data-i18n-label="nav.label" aria-label="映画帳">
+    <a class="brand" href="index.html" data-i18n="brand">映画帳</a>
+    <a href="index.html" data-i18n="nav.screenings">上映帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="nenrin.html" aria-current="page" data-i18n="nav.rings">年輪</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kuuseki.html" data-i18n="nav.seats">空席</a><span class="dot" aria-hidden="true">·</span>
+    <a href="oboegaki.html" data-i18n="nav.diary">覚書</a>
+    <span class="lang" role="group" data-i18n-label="lang.label" aria-label="言語">
+      <button type="button" data-lang="ja" aria-pressed="true">JP</button><span class="dot" aria-hidden="true">·</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </nav>
+  <h1 data-i18n="rings.title">年輪</h1>
+  <p class="lead" data-i18n="rings.lead">一年がひとまわり。観た映画は、その季節の位置に小さな点として残る。</p>
+
+  <div class="rings-layout">
+    <div class="rings-wrap" id="rings"></div>
+    <div class="rings-side">
+      <div class="note-box" id="note" aria-live="polite" hidden></div>
+    </div>
+  </div>
+
+  <section class="log">
+    <div class="log-bar">
+      <button type="button" class="log-toggle" id="log-toggle" aria-expanded="false" aria-controls="log-body"><span data-i18n="log.summary">記録</span></button>
+      <button type="button" class="log-filter" id="log-cinema" aria-pressed="false" aria-controls="log-body" data-i18n="log.cinema">映画館</button>
+      <button type="button" class="log-filter is-diary" id="log-diary" aria-pressed="false" aria-controls="log-body" data-i18n="log.diary">覚書</button>
+    </div>
+    <div id="log-body" hidden>
+      <ol class="log-list" id="log-list"></ol>
+      <p class="footnote" id="log-sample"></p>
+    </div>
+  </section>
+  <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
+    <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
+  </footer>
+</main>
+<script type="module" src="js/nenrin.js"></script>
+</body>
+</html>

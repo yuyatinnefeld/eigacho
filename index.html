@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上映帳 · 映画帳</title>
+<meta name="description" content="デュッセルドルフの映画館で、日時の決まっている上映だけを集めた帳面。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-doc="screenings.doc">
+<main class="page">
+  <nav class="nav" data-i18n-label="nav.label" aria-label="映画帳">
+    <a class="brand" href="index.html" data-i18n="brand">映画帳</a>
+    <a href="index.html" aria-current="page" data-i18n="nav.screenings">上映帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="nenrin.html" data-i18n="nav.rings">年輪</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kuuseki.html" data-i18n="nav.seats">空席</a><span class="dot" aria-hidden="true">·</span>
+    <a href="oboegaki.html" data-i18n="nav.diary">覚書</a>
+    <span class="lang" role="group" data-i18n-label="lang.label" aria-label="言語">
+      <button type="button" data-lang="ja" aria-pressed="true">JP</button><span class="dot" aria-hidden="true">·</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </nav>
+  <h1 data-i18n="screenings.title">上映帳</h1>
+  <p class="lead" data-i18n="screenings.lead">デュッセルドルフの映画館で、日時の決まっている上映だけ。迷ったら、どれか一本だけ。</p>
+
+  <section class="tonight" aria-labelledby="tonight-label">
+    <div class="tonight-head">
+      <span class="label" id="tonight-label" data-i18n="tonight.label">今日の一本</span>
+    </div>
+    <div class="tonight-body" id="tonight" aria-live="polite"></div>
+    <button type="button" class="button" id="pick" data-i18n="tonight.button">ひとつ選ぶ</button>
+  </section>
+
+  <div class="shelves" id="shelves"></div>
+
+  <p class="footnote" id="footnote"></p>
+  <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
+    <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
+  </footer>
+</main>
+<script type="module" src="js/screenings.js"></script>
+</body>
+</html>

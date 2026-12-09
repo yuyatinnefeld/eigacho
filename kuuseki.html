@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空席 · 映画帳</title>
+<meta name="description" content="観に行くはずだったのに、行けなかった上映の記録。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-doc="seats.doc">
+<main class="page">
+  <nav class="nav" data-i18n-label="nav.label" aria-label="映画帳">
+    <a class="brand" href="index.html" data-i18n="brand">映画帳</a>
+    <a href="index.html" data-i18n="nav.screenings">上映帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span class="dot" aria-hidden="true">·</span>
+    <a href="nenrin.html" data-i18n="nav.rings">年輪</a><span class="dot" aria-hidden="true">·</span>
+    <a href="kuuseki.html" aria-current="page" data-i18n="nav.seats">空席</a><span class="dot" aria-hidden="true">·</span>
+    <a href="oboegaki.html" data-i18n="nav.diary">覚書</a>
+    <span class="lang" role="group" data-i18n-label="lang.label" aria-label="言語">
+      <button type="button" data-lang="ja" aria-pressed="true">JP</button><span class="dot" aria-hidden="true">·</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </nav>
+  <h1 data-i18n="seats.title">空席</h1>
+  <p class="lead" data-i18n="seats.lead">上映帳に載せたのに、行けなかった回。</p>
+
+  <div class="seat-row" id="seats" role="group" data-i18n-label="seats.rowLabel" aria-label="空いた席"></div>
+  <p class="seat-legend" id="legend"></p>
+
+  <ol class="missed-list" id="list"></ol>
+  <p class="footnote" id="footnote"></p>
+
+  <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
+    <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
+  </footer>
+</main>
+<script type="module" src="js/kuuseki.js"></script>
+</body>
+</html>

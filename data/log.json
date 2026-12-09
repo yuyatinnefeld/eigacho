@@ -1,0 +1,3947 @@
+{
+  "schema": 1,
+  "sample": false,
+  "note": "観た映画の記録。新しい順に上から書き足す。checked: false は作品の特定に自信がないもの。where は「映画館」か「家」、note は一言だけ（なくてもいい）。",
+  "items": [
+    {
+      "date": "2026-11-26",
+      "title": {
+        "ja": "ロブスター",
+        "en": "The Lobster"
+      },
+      "director": {
+        "ja": "ヨルゴス・ランティモス",
+        "en": "Yorgos Lanthimos"
+      },
+      "year": 2015,
+      "countries": [
+        "GR",
+        "GB",
+        "IE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-25",
+      "title": {
+        "ja": "母なる証明",
+        "en": "Mother"
+      },
+      "director": {
+        "ja": "ポン・ジュノ",
+        "en": "Bong Joon Ho"
+      },
+      "year": 2009,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-25",
+      "title": {
+        "ja": "憐れみの3章",
+        "en": "Kinds of Kindness"
+      },
+      "director": {
+        "ja": "ヨルゴス・ランティモス",
+        "en": "Yorgos Lanthimos"
+      },
+      "year": 2024,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-24",
+      "title": {
+        "ja": "街の灯",
+        "en": "City Lights"
+      },
+      "director": {
+        "ja": "チャールズ・チャップリン",
+        "en": "Charlie Chaplin"
+      },
+      "year": 1931,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-23",
+      "title": {
+        "ja": "グエムル 漢江の怪物",
+        "en": "The Host"
+      },
+      "director": {
+        "ja": "ポン・ジュノ",
+        "en": "Bong Joon Ho"
+      },
+      "year": 2006,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-20",
+      "title": {
+        "ja": "旅と日々",
+        "en": "Two Seasons, Two Strangers"
+      },
+      "director": {
+        "ja": "三宅唱",
+        "en": "Sho Miyake"
+      },
+      "year": 2025,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-20",
+      "title": {
+        "ja": "海辺の一日",
+        "en": "That Day, on the Beach"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 1983,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-17",
+      "title": {
+        "ja": "恋恋風塵",
+        "en": "Dust in the Wind"
+      },
+      "director": {
+        "ja": "ホウ・シャオシェン",
+        "en": "Hou Hsiao-hsien"
+      },
+      "year": 1986,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-15",
+      "title": {
+        "ja": "バーニング 劇場版",
+        "en": "Burning"
+      },
+      "director": {
+        "ja": "イ・チャンドン",
+        "en": "Lee Chang-dong"
+      },
+      "year": 2018,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-13",
+      "title": {
+        "ja": "ブエノスアイレス",
+        "en": "Happy Together"
+      },
+      "director": {
+        "ja": "ウォン・カーウァイ",
+        "en": "Wong Kar-wai"
+      },
+      "year": 1997,
+      "countries": [
+        "HK"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-11-10",
+      "title": {
+        "ja": "仮面／ペルソナ",
+        "en": "Persona"
+      },
+      "director": {
+        "ja": "イングマール・ベルイマン",
+        "en": "Ingmar Bergman"
+      },
+      "year": 1966,
+      "countries": [
+        "SE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "BergmanのPersonaを初めて観た。アルマとエリーサベットの物語についてはすでによく論じられているので、ここでは触れない。気になったのは、映画の中で「誰が何を見ているのか」という構造。物語が始まる前の約7分間、蜘蛛、性器、羊の屠殺、手のひらに打ち込まれる釘、部屋に横たわる死体といった映像が流れる。その最後に、少年がぼやけた女性の顔が映るスクリーンに手を伸ばす。ここから物語が始まる。物語に入ると、病室のエリーサベットがテレビでベトナムの僧侶の焼身自殺の映像を見て、怯える場面がある。ここで見る層を数えてみると、こうなる。",
+          "観客の私たち → 少年が見るスクリーン → そこに映るエリーサベット → 彼女が見るテレビ → 僧侶の映像",
+          "私が気になったのは、この一番奥にある僧侶の映像の位置。映画のアルマもエリーサベットも手紙もガラスも、すべて映画内で作られた物語だ。それに対して僧侶の映像は、ベトナム戦争期に実際に起きた出来事の記録。つまり、映画の中でもっとも現実に近い暴力が、もっとも何重にも隔てられた層に置かれている。この配置は偶然ではないと思う。私たちは現実の暴力を、いつも何かを通してしか見ていない。画面、写真、ニュースを通せば通すほど、本来は遠いものになるはず。それなのにエリーサベットは、テレビの前で後ずさりするほど怯える。何重にも隔てられても、現実は届いてしまう。",
+          "終盤に撮影クルーが映る場面も、同じ構造の中にあると思う。観客は見ている側であることを、映画自身に思い出させられる。私たちも実はエリーサベットと一緒でこの層の一番手前にいる。この冒頭と結末に出てくる少年については、個人的な解釈になるが、自分自身を客観的に見つめる視点だと読んでいる。そう読むと、手紙とガラスの場面（表面には見えない暴力が、見える暴力に変わる場面）も、僧侶の映像と同じ画面の流れの中に置かれていることになる。内側の見えない暴力は、記録映像の暴力と同じように、現実に届く。この映画は、そう言っているのではないかと感じる。"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "title": {
+        "ja": "ロード・オブ・ザ・リング",
+        "en": "The Lord of the Rings: The Fellowship of the Ring"
+      },
+      "director": {
+        "ja": "ピーター・ジャクソン",
+        "en": "Peter Jackson"
+      },
+      "year": 2001,
+      "countries": [
+        "NZ",
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-10-31",
+      "title": {
+        "ja": "シャイニング",
+        "en": "The Shining"
+      },
+      "director": {
+        "ja": "スタンリー・キューブリック",
+        "en": "Stanley Kubrick"
+      },
+      "year": 1980,
+      "countries": [
+        "US",
+        "GB"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-10-23",
+      "title": {
+        "ja": "DISTANCE",
+        "en": "Distance"
+      },
+      "director": {
+        "ja": "是枝裕和",
+        "en": "Hirokazu Kore-eda"
+      },
+      "year": 2001,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-22",
+      "title": {
+        "ja": "Tony",
+        "en": "Tony"
+      },
+      "director": {
+        "ja": "マット・ジョンソン",
+        "en": "Matt Johnson"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "checked": false
+    },
+    {
+      "date": "2026-10-22",
+      "title": {
+        "ja": "憎しみ",
+        "en": "La Haine"
+      },
+      "director": {
+        "ja": "マチュー・カソヴィッツ",
+        "en": "Mathieu Kassovitz"
+      },
+      "year": 1995,
+      "countries": [
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-22",
+      "title": {
+        "ja": "ヘンリー・シュガーのワンダフルな物語",
+        "en": "The Wonderful Story of Henry Sugar"
+      },
+      "director": {
+        "ja": "ウェス・アンダーソン",
+        "en": "Wes Anderson"
+      },
+      "year": 2023,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-21",
+      "title": {
+        "ja": "彼とわたしの漂流日記",
+        "en": "Castaway on the Moon"
+      },
+      "director": {
+        "ja": "イ・ヘジュン",
+        "en": "Lee Hae-jun"
+      },
+      "year": 2009,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-21",
+      "title": {
+        "ja": "パンチドランク・ラブ",
+        "en": "Punch-Drunk Love"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2002,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-20",
+      "title": {
+        "ja": "乱",
+        "en": "Ran"
+      },
+      "director": {
+        "ja": "黒澤明",
+        "en": "Akira Kurosawa"
+      },
+      "year": 1985,
+      "countries": [
+        "JP",
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-20",
+      "title": {
+        "ja": "ブギーナイツ",
+        "en": "Boogie Nights"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 1997,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-19",
+      "title": {
+        "ja": "Digger",
+        "en": "Digger"
+      },
+      "director": {
+        "ja": "アレハンドロ・G・イニャリトゥ",
+        "en": "Alejandro G. Iñárritu"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "diary": {
+        "ja": [
+          "酷評の嵐に観に行くべきか迷っていたが、知り合いからJust Watchと背中を押され、Diggerを観に映画館へ足を運んだ。Birdman、Babelで知られるIñárritu監督の、ものづくりに対する赤裸々な苦悩と葛藤が伝わってくる。皮肉なことに、溜まった鬱憤を吐き出すために作られたはずの風刺劇ですら、結局は巨大資本の掌の上にあり、大衆の怒りが爆発しないためのガス抜きとして機能してしまっている。そんな救いのない構造までもが冷徹に暴き出される。資本がなければ成立しない映画や演劇という表現そのものへの痛烈な風刺。作り手自身をも傷つけるようなその容赦のなさに、観る者の好き嫌いははっきり分かれるだろう。",
+          "観終わったあとにこれほど深く考えさせられる作品も稀だ。つい配信で済ませてしまいがちなタイプの映画かもしれないが、圧倒的に独特な映像と音響の設計は、映画館でこそ真価を発揮する。この映画をスクリーンで体験できて本当によかった。1億ドル以上もの大赤字を出したとも言われているが、ワーナー・ブラザースが最後に放った、極めて緻密で野心的な大作。今は正当に評価されずとも、数年後には必ず再評価されるはず。大赤字でもこんな映画を世に送り出してくれたことに深く感謝。"
+        ]
+      },
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-10-15",
+      "title": {
+        "ja": "Hope",
+        "en": "Hope"
+      },
+      "director": {
+        "ja": "ナ・ホンジン",
+        "en": "Na Hong-jin"
+      },
+      "year": 2026,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "diary": {
+        "ja": [
+          "ドイツでもやっと上映が始まった、ナ・ホンジン監督の最新作、Hope。事前にSF作品と聞いていたけれど、さすがナ・ホンジン、やはり根底には濃厚なホラーの空気が流れている。これまでアバターやプレデターといったハリウッドのSF大作にはあまりハマれなかった自分だが、本作はエイリアンに匹敵するほど夢中になれた。未知の存在に対する生理的な恐怖とサバイバルの緊張感が凄まじい。それに加えてここまで派手に銃撃戦を繰り広げるアジア映画も珍しい。ジャンルの枠に収まらない相変わらずの豪快さが心地いい。血気盛んな田舎のジジイたちが生き生きと狩りに興じる姿はどこか愛嬌すらある。物語の構造は、監督の過去作The Wailingにも通じるものがある。最初は小さな違和感や不可解な出来事から始まり、気づけば人間の理解を超えた規模へと事態が膨れ上がっていく。理屈で解き明かそうとするよりも、押し寄せる恐怖と緊張感、そして怒涛のアクションのうねりに身を委ねるべき作品だ。",
+          "ただ一つ惜しい点を挙げるなら、エイリアンの心情を少し早い段階で見せすぎてしまったこと。もう少し得体の知れない不気味さを保ったまま、純粋なホラーとして引っ張ってほしかった気もする。また、宇宙船のシーンなどはTrailerに入れず、観客に事前情報なしで目撃させてほしかった。それさえなければ、物語の展開を予測することなく、さらに純粋な驚きを与えられたはず。"
+        ]
+      },
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-10-14",
+      "title": {
+        "ja": "HANA-BI",
+        "en": "Hana-bi"
+      },
+      "director": {
+        "ja": "北野武",
+        "en": "Takeshi Kitano"
+      },
+      "year": 1997,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-13",
+      "title": {
+        "ja": "自転車泥棒",
+        "en": "Bicycle Thieves"
+      },
+      "director": {
+        "ja": "ヴィットリオ・デ・シーカ",
+        "en": "Vittorio De Sica"
+      },
+      "year": 1948,
+      "countries": [
+        "IT"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-11",
+      "title": {
+        "ja": "REVENGE リベンジ",
+        "en": "Revenge"
+      },
+      "director": {
+        "ja": "コラリー・ファルジャ",
+        "en": "Coralie Fargeat"
+      },
+      "year": 2017,
+      "countries": [
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-11",
+      "title": {
+        "ja": "嗤う分身",
+        "en": "The Double"
+      },
+      "director": {
+        "ja": "リチャード・アイオアディ",
+        "en": "Richard Ayoade"
+      },
+      "year": 2013,
+      "countries": [
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-11",
+      "title": {
+        "ja": "籠の中の乙女",
+        "en": "Dogtooth"
+      },
+      "director": {
+        "ja": "ヨルゴス・ランティモス",
+        "en": "Yorgos Lanthimos"
+      },
+      "year": 2009,
+      "countries": [
+        "GR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-10",
+      "title": {
+        "ja": "リリイ・シュシュのすべて",
+        "en": "All About Lily Chou-Chou"
+      },
+      "director": {
+        "ja": "岩井俊二",
+        "en": "Shunji Iwai"
+      },
+      "year": 2001,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-10",
+      "title": {
+        "ja": "A GHOST STORY ア・ゴースト・ストーリー",
+        "en": "A Ghost Story"
+      },
+      "director": {
+        "ja": "デヴィッド・ロウリー",
+        "en": "David Lowery"
+      },
+      "year": 2017,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-09",
+      "title": {
+        "ja": "あみこ",
+        "en": "Amiko"
+      },
+      "director": {
+        "ja": "山中瑶子",
+        "en": "Yoko Yamanaka"
+      },
+      "year": 2017,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-08",
+      "title": {
+        "ja": "シェフ 三ツ星フードトラック始めました",
+        "en": "Chef"
+      },
+      "director": {
+        "ja": "ジョン・ファヴロー",
+        "en": "Jon Favreau"
+      },
+      "year": 2014,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-07",
+      "title": {
+        "ja": "複製された男",
+        "en": "Enemy"
+      },
+      "director": {
+        "ja": "ドゥニ・ヴィルヌーヴ",
+        "en": "Denis Villeneuve"
+      },
+      "year": 2013,
+      "countries": [
+        "CA",
+        "ES"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-05",
+      "title": {
+        "ja": "TOKYO!",
+        "en": "Tokyo!"
+      },
+      "director": {
+        "ja": "ポン・ジュノ ほか",
+        "en": "Bong Joon Ho and others"
+      },
+      "year": 2008,
+      "countries": [
+        "JP",
+        "FR",
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-02",
+      "title": {
+        "ja": "プライベート・ライアン",
+        "en": "Saving Private Ryan"
+      },
+      "director": {
+        "ja": "スティーヴン・スピルバーグ",
+        "en": "Steven Spielberg"
+      },
+      "year": 1998,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-10-02",
+      "title": {
+        "ja": "牯嶺街少年殺人事件",
+        "en": "A Brighter Summer Day"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 1991,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-29",
+      "title": {
+        "ja": "ラン・ローラ・ラン",
+        "en": "Run Lola Run"
+      },
+      "director": {
+        "ja": "トム・ティクヴァ",
+        "en": "Tom Tykwer"
+      },
+      "year": 1998,
+      "countries": [
+        "DE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-27",
+      "title": {
+        "ja": "デス・プルーフ",
+        "en": "Death Proof"
+      },
+      "director": {
+        "ja": "クエンティン・タランティーノ",
+        "en": "Quentin Tarantino"
+      },
+      "year": 2007,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "Death Proofも、昔なんとなく観たきりで細部をよく覚えておらず再鑑賞。1970年代アメリカのB級映画文化のザラついた雰囲気に浸りながら観終えた今、本作はタランティーノ作品の中でも随一の傑作だと確信している。彼自身が唯一撮影監督も兼任しただけあって、画面の隅々までタランティーノのフェティシズムが全開。前半は、まるでレザボア・ドッグスの女性版のように、無意味な雑談と下ネタまじりのくだらない会話が延々と続く。この無駄が最高に心地よい。",
+          "そして後半、怒涛の逆襲劇へと雪崩れ込む。スタントウーマンのベルが走行中の車のボンネットにしがみつく命懸けのスタント、殺人鬼スタントマン・マイクの車を背後から容赦なく突き上げるカーチェイス、そしてラスト、女性3人がもういいでしょとこちらが言いたくなるほど彼を殴り倒す容赦ないリンチ。前半からじわじわと溜め込まれ、ぐつぐつと煮詰まった観客の鬱憤や復讐心を、一気に爆発させて爽快感へと変えてくれる。こうした退屈や不快感をギリギリまで煮詰め、最後の暴力で一気に解放するという構造は、後のOnce Upon a Time… in Hollywoodにも通じるものだ。感情の鍋をぐつぐつと煮込む手際が本当に上手く、そのあまりの振り切れ方に、最後は思わず腹を抱えて笑ってしまう。"
+        ]
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "title": {
+        "ja": "仁義なき戦い",
+        "en": "Battles Without Honor and Humanity"
+      },
+      "director": {
+        "ja": "深作欣二",
+        "en": "Kinji Fukasaku"
+      },
+      "year": 1973,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-26",
+      "title": {
+        "ja": "首",
+        "en": "Kubi"
+      },
+      "director": {
+        "ja": "北野武",
+        "en": "Takeshi Kitano"
+      },
+      "year": 2023,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-26",
+      "title": {
+        "ja": "日本の夜と霧",
+        "en": "Night and Fog in Japan"
+      },
+      "director": {
+        "ja": "大島渚",
+        "en": "Nagisa Ōshima"
+      },
+      "year": 1960,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-25",
+      "title": {
+        "ja": "スパイダーマン：ブランニューデイ",
+        "en": "Spider-Man: Brand New Day"
+      },
+      "director": {
+        "ja": "デスティン・ダニエル・クレットン",
+        "en": "Destin Daniel Cretton"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-09-25",
+      "title": {
+        "ja": "すばらしき世界",
+        "en": "Under the Open Sky"
+      },
+      "director": {
+        "ja": "西川美和",
+        "en": "Miwa Nishikawa"
+      },
+      "year": 2020,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-24",
+      "title": {
+        "ja": "お遊さま",
+        "en": "Miss Oyu"
+      },
+      "director": {
+        "ja": "溝口健二",
+        "en": "Kenji Mizoguchi"
+      },
+      "year": 1951,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-21",
+      "title": {
+        "ja": "夏の庭 The Friends",
+        "en": "The Friends"
+      },
+      "director": {
+        "ja": "相米慎二",
+        "en": "Shinji Sōmai"
+      },
+      "year": 1994,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-20",
+      "title": {
+        "ja": "台北ストーリー",
+        "en": "Taipei Story"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 1985,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-19",
+      "title": {
+        "ja": "クルックリン",
+        "en": "Crooklyn"
+      },
+      "director": {
+        "ja": "スパイク・リー",
+        "en": "Spike Lee"
+      },
+      "year": 1994,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-19",
+      "title": {
+        "ja": "お引越し",
+        "en": "Moving"
+      },
+      "director": {
+        "ja": "相米慎二",
+        "en": "Shinji Sōmai"
+      },
+      "year": 1993,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "今回はあえてテーマを決めず、直感でセレクトした。昔なんとなく観た記憶はあるものの、細部をよく覚えていなかった。お引越しを再鑑賞。これも相米慎二監督の作品だったのかと改めて驚きつつ、スクリーンに向き合う。舞台は美しい京都の夏。実は相米監督は東北・北海道育ちで京都の出身ではない。だからこそ、地元の人間には当たり前である古都の風景を、外の人の眼差しでどこか非日常的な空間として鮮やかに切り取ることができたのだろう。",
+          "小学六年生の主人公・レンコは、両親の離婚という現実をどうしても受け入れられない。二人の関係を取り戻そうと無茶な計画を立てては空回りし、やがて衝動的に家出する。早朝、琵琶湖のほとりで繰り広げられる幻影的なシーンは何度見ても圧巻。もう一人の自分自身と向き合い、最後にその身体を強く抱きしめて、子供時代の終わりを自ら切なくも祝福するレンコ。残酷な現実を受け入れて一歩踏み出す彼女の夏の成長を、過剰な説明を一切排し、圧倒的な映像の力だけで描き切った。"
+        ]
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "title": {
+        "ja": "ひゃくえむ。",
+        "en": "100 Meters"
+      },
+      "director": {
+        "ja": "岩井澤健治",
+        "en": "Kenji Iwaisawa"
+      },
+      "year": 2025,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "checked": false
+    },
+    {
+      "date": "2026-09-17",
+      "title": {
+        "ja": "ROMA/ローマ",
+        "en": "Roma"
+      },
+      "director": {
+        "ja": "アルフォンソ・キュアロン",
+        "en": "Alfonso Cuarón"
+      },
+      "year": 2018,
+      "countries": [
+        "MX"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-17",
+      "title": {
+        "ja": "トイ・ストーリー5",
+        "en": "Toy Story 5"
+      },
+      "director": {
+        "ja": "アンドリュー・スタントン",
+        "en": "Andrew Stanton"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-09-17",
+      "title": {
+        "ja": "浮雲",
+        "en": "Floating Clouds"
+      },
+      "director": {
+        "ja": "成瀬巳喜男",
+        "en": "Mikio Naruse"
+      },
+      "year": 1955,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-16",
+      "title": {
+        "ja": "Chime",
+        "en": "Chime"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2024,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-14",
+      "title": {
+        "ja": "ペパーミント・キャンディー",
+        "en": "Peppermint Candy"
+      },
+      "director": {
+        "ja": "イ・チャンドン",
+        "en": "Lee Chang-dong"
+      },
+      "year": 1999,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-14",
+      "title": {
+        "ja": "ワンス・アポン・ア・タイム・イン・ハリウッド",
+        "en": "Once Upon a Time in Hollywood"
+      },
+      "director": {
+        "ja": "クエンティン・タランティーノ",
+        "en": "Quentin Tarantino"
+      },
+      "year": 2019,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-09-14",
+      "title": {
+        "ja": "ケス",
+        "en": "Kes"
+      },
+      "director": {
+        "ja": "ケン・ローチ",
+        "en": "Ken Loach"
+      },
+      "year": 1969,
+      "countries": [
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-12",
+      "title": {
+        "ja": "オデュッセイア",
+        "en": "The Odyssey"
+      },
+      "director": {
+        "ja": "クリストファー・ノーラン",
+        "en": "Christopher Nolan"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-09-11",
+      "title": {
+        "ja": "スパイダーマン：ブランニューデイ",
+        "en": "Spider-Man: Brand New Day"
+      },
+      "director": {
+        "ja": "デスティン・ダニエル・クレットン",
+        "en": "Destin Daniel Cretton"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-09-07",
+      "title": {
+        "ja": "タンジェリン",
+        "en": "Tangerine"
+      },
+      "director": {
+        "ja": "ショーン・ベイカー",
+        "en": "Sean Baker"
+      },
+      "year": 2015,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-06",
+      "title": {
+        "ja": "蛇の道",
+        "en": "Serpent's Path"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2024,
+      "countries": [
+        "FR",
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "checked": false
+    },
+    {
+      "date": "2026-09-02",
+      "title": {
+        "ja": "ファーゴ",
+        "en": "Fargo"
+      },
+      "director": {
+        "ja": "ジョエル＆イーサン・コーエン",
+        "en": "Joel & Ethan Coen"
+      },
+      "year": 1996,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-02",
+      "title": {
+        "ja": "パスト ライブス 再会",
+        "en": "Past Lives"
+      },
+      "director": {
+        "ja": "セリーヌ・ソン",
+        "en": "Celine Song"
+      },
+      "year": 2023,
+      "countries": [
+        "US",
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-09-01",
+      "title": {
+        "ja": "ツリー・オブ・ライフ",
+        "en": "The Tree of Life"
+      },
+      "director": {
+        "ja": "テレンス・マリック",
+        "en": "Terrence Malick"
+      },
+      "year": 2011,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-31",
+      "title": {
+        "ja": "ファイト・クラブ",
+        "en": "Fight Club"
+      },
+      "director": {
+        "ja": "デヴィッド・フィンチャー",
+        "en": "David Fincher"
+      },
+      "year": 1999,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-26",
+      "title": {
+        "ja": "ノーカントリー",
+        "en": "No Country for Old Men"
+      },
+      "director": {
+        "ja": "ジョエル＆イーサン・コーエン",
+        "en": "Joel & Ethan Coen"
+      },
+      "year": 2007,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-26",
+      "title": {
+        "ja": "左利きの少女",
+        "en": "Left-Handed Girl"
+      },
+      "director": {
+        "ja": "ツォウ・シーチン",
+        "en": "Shih-Ching Tsou"
+      },
+      "year": 2025,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "checked": false
+    },
+    {
+      "date": "2026-08-25",
+      "title": {
+        "ja": "カモン カモン",
+        "en": "C'mon C'mon"
+      },
+      "director": {
+        "ja": "マイク・ミルズ",
+        "en": "Mike Mills"
+      },
+      "year": 2021,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-23",
+      "title": {
+        "ja": "セントラル・ステーション",
+        "en": "Central Station"
+      },
+      "director": {
+        "ja": "ウォルター・サレス",
+        "en": "Walter Salles"
+      },
+      "year": 1998,
+      "countries": [
+        "BR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-23",
+      "title": {
+        "ja": "息子の部屋",
+        "en": "The Son's Room"
+      },
+      "director": {
+        "ja": "ナンニ・モレッティ",
+        "en": "Nanni Moretti"
+      },
+      "year": 2001,
+      "countries": [
+        "IT"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-22",
+      "title": {
+        "ja": "チャイナタウン",
+        "en": "Chinatown"
+      },
+      "director": {
+        "ja": "ロマン・ポランスキー",
+        "en": "Roman Polanski"
+      },
+      "year": 1974,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "filmwerkstatt"
+    },
+    {
+      "date": "2026-08-21",
+      "title": {
+        "ja": "真実",
+        "en": "The Truth"
+      },
+      "director": {
+        "ja": "是枝裕和",
+        "en": "Hirokazu Kore-eda"
+      },
+      "year": 2019,
+      "countries": [
+        "FR",
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-21",
+      "title": {
+        "ja": "ANORA アノーラ",
+        "en": "Anora"
+      },
+      "director": {
+        "ja": "ショーン・ベイカー",
+        "en": "Sean Baker"
+      },
+      "year": 2024,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-20",
+      "title": {
+        "ja": "歩いても 歩いても",
+        "en": "Still Walking"
+      },
+      "director": {
+        "ja": "是枝裕和",
+        "en": "Hirokazu Kore-eda"
+      },
+      "year": 2008,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-20",
+      "title": {
+        "ja": "マルセル 靴をはいた小さな貝",
+        "en": "Marcel the Shell with Shoes On"
+      },
+      "director": {
+        "ja": "ディーン・フライシャー・キャンプ",
+        "en": "Dean Fleischer Camp"
+      },
+      "year": 2021,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-19",
+      "title": {
+        "ja": "東京暮色",
+        "en": "Tokyo Twilight"
+      },
+      "director": {
+        "ja": "小津安二郎",
+        "en": "Yasujirō Ozu"
+      },
+      "year": 1957,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-19",
+      "title": {
+        "ja": "クレイマー、クレイマー",
+        "en": "Kramer vs. Kramer"
+      },
+      "director": {
+        "ja": "ロバート・ベントン",
+        "en": "Robert Benton"
+      },
+      "year": 1979,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-19",
+      "title": {
+        "ja": "レッド・ロケット",
+        "en": "Red Rocket"
+      },
+      "director": {
+        "ja": "ショーン・ベイカー",
+        "en": "Sean Baker"
+      },
+      "year": 2021,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-17",
+      "title": {
+        "ja": "Father Mother Sister Brother",
+        "en": "Father Mother Sister Brother"
+      },
+      "director": {
+        "ja": "ジム・ジャームッシュ",
+        "en": "Jim Jarmusch"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-15",
+      "title": {
+        "ja": "My Father's Shadow",
+        "en": "My Father's Shadow"
+      },
+      "director": {
+        "ja": "アキノラ・デイヴィス・ジュニア",
+        "en": "Akinola Davies Jr."
+      },
+      "year": 2025,
+      "countries": [
+        "GB",
+        "NG"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "checked": false,
+      "diary": {
+        "ja": [
+          "おそらく今年最後の真夏の日。友達に勧められた、ナイジェリアの家族を描いたMy Father’s Shadowを鑑賞した。映画が終わる頃には、さっきまでの暑さがどこかへ消え、少し肌寒くなっていた。家族の物語を通して、当時のナイジェリアで生きることの難しさを映し出した作品。父親が不在でありながら、そこに愛は存在し得るのか。そんな問いを投げかけてくる。あまり知らなかったが、実はナイジェリアは年間2000本以上の映画を制作するNollywoodと呼ばれ、Bollywoodに次ぐ規模を誇る巨大な映画産業があるらしく、一度は行ってみたい国。"
+        ]
+      },
+      "cinema": "filmwerkstatt"
+    },
+    {
+      "date": "2026-08-08",
+      "title": {
+        "ja": "殺人の追憶",
+        "en": "Memories of Murder"
+      },
+      "director": {
+        "ja": "ポン・ジュノ",
+        "en": "Bong Joon Ho"
+      },
+      "year": 2003,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-07",
+      "title": {
+        "ja": "流浪の月",
+        "en": "The Wandering Moon"
+      },
+      "director": {
+        "ja": "李相日",
+        "en": "Lee Sang-il"
+      },
+      "year": 2022,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-02",
+      "title": {
+        "ja": "オアシス",
+        "en": "Oasis"
+      },
+      "director": {
+        "ja": "イ・チャンドン",
+        "en": "Lee Chang-dong"
+      },
+      "year": 2002,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-02",
+      "title": {
+        "ja": "8 1/2",
+        "en": "8½"
+      },
+      "director": {
+        "ja": "フェデリコ・フェリーニ",
+        "en": "Federico Fellini"
+      },
+      "year": 1963,
+      "countries": [
+        "IT"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-02",
+      "title": {
+        "ja": "犬ヶ島",
+        "en": "Isle of Dogs"
+      },
+      "director": {
+        "ja": "ウェス・アンダーソン",
+        "en": "Wes Anderson"
+      },
+      "year": 2018,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-08-01",
+      "title": {
+        "ja": "シリアスマン",
+        "en": "A Serious Man"
+      },
+      "director": {
+        "ja": "ジョエル＆イーサン・コーエン",
+        "en": "Joel & Ethan Coen"
+      },
+      "year": 2009,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-31",
+      "title": {
+        "ja": "さすらいの二人",
+        "en": "The Passenger"
+      },
+      "director": {
+        "ja": "ミケランジェロ・アントニオーニ",
+        "en": "Michelangelo Antonioni"
+      },
+      "year": 1975,
+      "countries": [
+        "IT"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-31",
+      "title": {
+        "ja": "野いちご",
+        "en": "Wild Strawberries"
+      },
+      "director": {
+        "ja": "イングマール・ベルイマン",
+        "en": "Ingmar Bergman"
+      },
+      "year": 1957,
+      "countries": [
+        "SE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-30",
+      "title": {
+        "ja": "鏡",
+        "en": "Mirror"
+      },
+      "director": {
+        "ja": "アンドレイ・タルコフスキー",
+        "en": "Andrei Tarkovsky"
+      },
+      "year": 1975,
+      "countries": [
+        "SU"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-29",
+      "title": {
+        "ja": "マルホランド・ドライブ",
+        "en": "Mulholland Drive"
+      },
+      "director": {
+        "ja": "デヴィッド・リンチ",
+        "en": "David Lynch"
+      },
+      "year": 2001,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-29",
+      "title": {
+        "ja": "魚影の群れ",
+        "en": "The Catch"
+      },
+      "director": {
+        "ja": "相米慎二",
+        "en": "Shinji Sōmai"
+      },
+      "year": 1983,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-28",
+      "title": {
+        "ja": "レディ・バード",
+        "en": "Lady Bird"
+      },
+      "director": {
+        "ja": "グレタ・ガーウィグ",
+        "en": "Greta Gerwig"
+      },
+      "year": 2017,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-27",
+      "title": {
+        "ja": "脳内ニューヨーク",
+        "en": "Synecdoche, New York"
+      },
+      "director": {
+        "ja": "チャーリー・カウフマン",
+        "en": "Charlie Kaufman"
+      },
+      "year": 2008,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-17",
+      "title": {
+        "ja": "オデュッセイア",
+        "en": "The Odyssey"
+      },
+      "director": {
+        "ja": "クリストファー・ノーラン",
+        "en": "Christopher Nolan"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "久々に映画館へ。正直、古代や神話を題材にした映画は、そこまで自分の好みのジャンルではない。Gladiator、Troy、300も観たけれど、悪くはないものの、自分にはそこまで刺さらなかった。神話を現代的なCGファンタジーとして消費するような作品に、あまり惹かれない。だから、どちらかというと現実的に撮られる、侍や戦国武将を描いた日本の歴史映画は好きなのに、超人的な英雄を描く古代ギリシャ系の作品には、なかなか今まで入り込めなかった。神話というジャンル自体が難しいのも事実。誰もが知っている物語であり、神という人間を超えた存在を描くからこそ、ただ派手に映像化するだけではなく、現代の観客にどう届けるかが問われる。",
+          "今回、巨匠ノーランがそれをどう描くのかには興味があった。数々のジャンル映画に挑戦してきて、彼がまだ撮っていないジャンルとしたら、ホラーか神話ぐらいしか残っていなかったんだろうなと感じる。本作では、オデュッセウスを無敵の英雄ではなく、しっかりとした一人の迷える男として描いていた。航海ならぬ後悔の旅の果てに、彼が見たものは自分の人生と、自分が犯した罪の大きさだった。この人間臭い部分にフォーカスを置いたのはGood。あと、魔女キルケが男たちを豚に変えるシーンはなかなかいいボディホラーだったので、次はホラー純度を高めた、少し低予算でハリウッドのスターキャスティングに頼らない作品を作ってもらいたい。"
+        ]
+      },
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-07-16",
+      "title": {
+        "ja": "プロジェクト・ヘイル・メアリー",
+        "en": "Project Hail Mary"
+      },
+      "director": {
+        "ja": "フィル・ロード＆クリストファー・ミラー",
+        "en": "Phil Lord & Christopher Miller"
+      },
+      "year": 2026,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-07-16",
+      "title": {
+        "ja": "ミナリ",
+        "en": "Minari"
+      },
+      "director": {
+        "ja": "リー・アイザック・チョン",
+        "en": "Lee Isaac Chung"
+      },
+      "year": 2020,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-11",
+      "title": {
+        "ja": "リンダ リンダ リンダ",
+        "en": "Linda Linda Linda"
+      },
+      "director": {
+        "ja": "山下敦弘",
+        "en": "Nobuhiro Yamashita"
+      },
+      "year": 2005,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-07-01",
+      "title": {
+        "ja": "波止場",
+        "en": "On the Waterfront"
+      },
+      "director": {
+        "ja": "エリア・カザン",
+        "en": "Elia Kazan"
+      },
+      "year": 1954,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-23",
+      "title": {
+        "ja": "mid90s ミッドナインティーズ",
+        "en": "Mid90s"
+      },
+      "director": {
+        "ja": "ジョナ・ヒル",
+        "en": "Jonah Hill"
+      },
+      "year": 2018,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "スケボーのザラザラしたデッキテープの感触。オーリーが初めてできたときの嬉しさ。従兄弟から借りて四六時中聴いたHIPHOP。初めてスクーターに乗った夏の日。背伸びして飲んだ焼酎の不味さ。そんな断片的な記憶が、一気に蘇ってくるような映画体験。しかし監督のジョナ・ヒルは、彼らの日々を美化せず冷徹に見せる。主人公Stevieが憧れていたかっこいいスケボー先輩たちは、実は空っぽで、未来も見えない、脆い、ただの人だったと気づく、そして彼は、その幻滅とともに憧れていた現実から卒業していく。ラスト、病院の待合室で観るホームビデオの中には、彼らが馬鹿騒ぎした日々が凝縮されて映っている。圧倒的に輝いていた瞬間、けれど同時に、それがもう二度と戻れない時間の残骸であることも突きつけてくる。何かを卒業したつもりで生きている大人の私たちに、静かに、しかし容赦なく迫ってくる一作。"
+        ]
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "title": {
+        "ja": "ゼア・ウィル・ビー・ブラッド",
+        "en": "There Will Be Blood"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2007,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-16",
+      "title": {
+        "ja": "aftersun アフターサン",
+        "en": "Aftersun"
+      },
+      "director": {
+        "ja": "シャーロット・ウェルズ",
+        "en": "Charlotte Wells"
+      },
+      "year": 2022,
+      "countries": [
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "A24について語られている記事や雑誌を読むと、必ずと言っていいほどAftersunがReferenceとして出てくる。実はまだ観たことがなかったので、やっと鑑賞。夏休みの旅行でトルコのFethiyeを訪れる、娘ソフィと父親カラム。ソフィから見た父との夏の記憶、あるいは記録。ホームビデオの粗い映像の中から、当時の空気や父の孤独が画面の外へと滲み出てくるような感覚。当時の幼いソフィが見ていた父と、大人になった今のソフィが記憶の中で再構築する父。その二つの記憶の間にある、決して埋められない距離が切ない。最後にはただ、遠ざかる父親の背中を見つめてしまう。"
+        ]
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "title": {
+        "ja": "グッドフェローズ",
+        "en": "Goodfellas"
+      },
+      "director": {
+        "ja": "マーティン・スコセッシ",
+        "en": "Martin Scorsese"
+      },
+      "year": 1990,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-06",
+      "title": {
+        "ja": "ヤンヤン 夏の想い出",
+        "en": "Yi Yi"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 2000,
+      "countries": [
+        "TW",
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "台湾ニューシネマの中心人物、Edward Yangの名作、Yi Yiを観る。約3時間という長尺で、最初の30分はめっちゃ眠かったが、次第にその世界観へ深く引き込まれていく。美しく、切ない家族のモザイクが描かれており、登場人物たちの人生の本質を垣間見たような、ハッとする瞬間がいくつもある。それでいて、当時の台湾社会もしっかりと描き出し、鋭く批判もしている。見終わった後に長く余韻が残る一作。映画の映像はこうあるべきだと思わされるほどの豊かさと色彩が広がっている。この感動を言い表すには自分の表現力が乏しくて悔しくなる。"
+        ]
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "title": {
+        "ja": "ノマドランド",
+        "en": "Nomadland"
+      },
+      "director": {
+        "ja": "クロエ・ジャオ",
+        "en": "Chloé Zhao"
+      },
+      "year": 2020,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-04",
+      "title": {
+        "ja": "彼岸花",
+        "en": "Equinox Flower"
+      },
+      "director": {
+        "ja": "小津安二郎",
+        "en": "Yasujirō Ozu"
+      },
+      "year": 1958,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-04",
+      "title": {
+        "ja": "ブゴニア",
+        "en": "Bugonia"
+      },
+      "director": {
+        "ja": "ヨルゴス・ランティモス",
+        "en": "Yorgos Lanthimos"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "atelier"
+    },
+    {
+      "date": "2026-06-03",
+      "title": {
+        "ja": "天使の涙",
+        "en": "Fallen Angels"
+      },
+      "director": {
+        "ja": "ウォン・カーウァイ",
+        "en": "Wong Kar-wai"
+      },
+      "year": 1995,
+      "countries": [
+        "HK"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-03",
+      "title": {
+        "ja": "Helpless",
+        "en": "Helpless"
+      },
+      "director": {
+        "ja": "青山真治",
+        "en": "Shinji Aoyama"
+      },
+      "year": 1996,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-06-01",
+      "title": {
+        "ja": "恋する惑星",
+        "en": "Chungking Express"
+      },
+      "director": {
+        "ja": "ウォン・カーウァイ",
+        "en": "Wong Kar-wai"
+      },
+      "year": 1994,
+      "countries": [
+        "HK"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-30",
+      "title": {
+        "ja": "ファントム・スレッド",
+        "en": "Phantom Thread"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2017,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-29",
+      "title": {
+        "ja": "勝手にしやがれ",
+        "en": "Breathless"
+      },
+      "director": {
+        "ja": "ジャン＝リュック・ゴダール",
+        "en": "Jean-Luc Godard"
+      },
+      "year": 1960,
+      "countries": [
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-23",
+      "title": {
+        "ja": "サブスタンス",
+        "en": "The Substance"
+      },
+      "director": {
+        "ja": "コラリー・ファルジャ",
+        "en": "Coralie Fargeat"
+      },
+      "year": 2024,
+      "countries": [
+        "FR",
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-22",
+      "title": {
+        "ja": "ジョゼと虎と魚たち",
+        "en": "Josee, the Tiger and the Fish"
+      },
+      "director": {
+        "ja": "犬童一心",
+        "en": "Isshin Inudō"
+      },
+      "year": 2003,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-21",
+      "title": {
+        "ja": "冷たい熱帯魚",
+        "en": "Cold Fish"
+      },
+      "director": {
+        "ja": "園子温",
+        "en": "Sion Sono"
+      },
+      "year": 2010,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-21",
+      "title": {
+        "ja": "リコリス・ピザ",
+        "en": "Licorice Pizza"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2021,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-20",
+      "title": {
+        "ja": "切腹",
+        "en": "Harakiri"
+      },
+      "director": {
+        "ja": "小林正樹",
+        "en": "Masaki Kobayashi"
+      },
+      "year": 1962,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-20",
+      "title": {
+        "ja": "わたしは、ダニエル・ブレイク",
+        "en": "I, Daniel Blake"
+      },
+      "director": {
+        "ja": "ケン・ローチ",
+        "en": "Ken Loach"
+      },
+      "year": 2016,
+      "countries": [
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-18",
+      "title": {
+        "ja": "All We Imagine as Light",
+        "en": "All We Imagine as Light"
+      },
+      "director": {
+        "ja": "パヤル・カパーリヤー",
+        "en": "Payal Kapadia"
+      },
+      "year": 2024,
+      "countries": [
+        "IN",
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-17",
+      "title": {
+        "ja": "トゥルーマン・ショー",
+        "en": "The Truman Show"
+      },
+      "director": {
+        "ja": "ピーター・ウィアー",
+        "en": "Peter Weir"
+      },
+      "year": 1998,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-16",
+      "title": {
+        "ja": "日日是好日",
+        "en": "Every Day a Good Day"
+      },
+      "director": {
+        "ja": "大森立嗣",
+        "en": "Tatsushi Ōmori"
+      },
+      "year": 2018,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-16",
+      "title": {
+        "ja": "パターソン",
+        "en": "Paterson"
+      },
+      "director": {
+        "ja": "ジム・ジャームッシュ",
+        "en": "Jim Jarmusch"
+      },
+      "year": 2016,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-15",
+      "title": {
+        "ja": "サイコ",
+        "en": "Psycho"
+      },
+      "director": {
+        "ja": "アルフレッド・ヒッチコック",
+        "en": "Alfred Hitchcock"
+      },
+      "year": 1960,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-12",
+      "title": {
+        "ja": "海がきこえる",
+        "en": "Ocean Waves"
+      },
+      "director": {
+        "ja": "望月智充",
+        "en": "Tomomi Mochizuki"
+      },
+      "year": 1993,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-10",
+      "title": {
+        "ja": "セーラー服と機関銃",
+        "en": "Sailor Suit and Machine Gun"
+      },
+      "director": {
+        "ja": "相米慎二",
+        "en": "Shinji Sōmai"
+      },
+      "year": 1981,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-08",
+      "title": {
+        "ja": "ミレニアム・マンボ",
+        "en": "Millennium Mambo"
+      },
+      "director": {
+        "ja": "ホウ・シャオシェン",
+        "en": "Hou Hsiao-hsien"
+      },
+      "year": 2001,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-08",
+      "title": {
+        "ja": "親切なクムジャさん",
+        "en": "Lady Vengeance"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2005,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-05-08",
+      "title": {
+        "ja": "ワン・バトル・アフター・アナザー",
+        "en": "One Battle After Another"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-05-01",
+      "title": {
+        "ja": "さがす",
+        "en": "Missing"
+      },
+      "director": {
+        "ja": "片山慎三",
+        "en": "Shinzo Katayama"
+      },
+      "year": 2022,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-30",
+      "title": {
+        "ja": "国宝",
+        "en": "Kokuho"
+      },
+      "director": {
+        "ja": "李相日",
+        "en": "Lee Sang-il"
+      },
+      "year": 2025,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "正直、ストーリーがありきたりだったのが残念。長すぎるため、もう少し短くできたでしょと内心思わざるを得なかった。もう一つ気になった点を言わせてもらうと、映像に日本のテレビドラマっぽい質感の部分があり、急に現実に引き戻されてしまったのも惜しい。けれど、それらを差し引いても歌舞伎を演じる劇中劇のパートは息を呑むほど美しく、魅力的で独自の世界観が広がっており、お釣りが来るほど良かった。"
+        ]
+      },
+      "cinema": "bambi"
+    },
+    {
+      "date": "2026-04-30",
+      "title": {
+        "ja": "スプリット",
+        "en": "Split"
+      },
+      "director": {
+        "ja": "M・ナイト・シャマラン",
+        "en": "M. Night Shyamalan"
+      },
+      "year": 2016,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-29",
+      "title": {
+        "ja": "罪人たち",
+        "en": "Sinners"
+      },
+      "director": {
+        "ja": "ライアン・クーグラー",
+        "en": "Ryan Coogler"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-28",
+      "title": {
+        "ja": "偶然と想像",
+        "en": "Wheel of Fortune and Fantasy"
+      },
+      "director": {
+        "ja": "濱口竜介",
+        "en": "Ryusuke Hamaguchi"
+      },
+      "year": 2021,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-28",
+      "title": {
+        "ja": "JSA",
+        "en": "Joint Security Area"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2000,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-27",
+      "title": {
+        "ja": "フランケンシュタイン",
+        "en": "Frankenstein"
+      },
+      "director": {
+        "ja": "ギレルモ・デル・トロ",
+        "en": "Guillermo del Toro"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-27",
+      "title": {
+        "ja": "渇き",
+        "en": "Thirst"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2009,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-27",
+      "title": {
+        "ja": "天国と地獄",
+        "en": "High and Low"
+      },
+      "director": {
+        "ja": "黒澤明",
+        "en": "Akira Kurosawa"
+      },
+      "year": 1963,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-27",
+      "title": {
+        "ja": "I Like Movies",
+        "en": "I Like Movies"
+      },
+      "director": {
+        "ja": "チャンドラー・レヴァック",
+        "en": "Chandler Levack"
+      },
+      "year": 2022,
+      "countries": [
+        "CA"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-25",
+      "title": {
+        "ja": "サイボーグでも大丈夫",
+        "en": "I'm a Cyborg, But That's OK"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2006,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-24",
+      "title": {
+        "ja": "NOPE ノープ",
+        "en": "Nope"
+      },
+      "director": {
+        "ja": "ジョーダン・ピール",
+        "en": "Jordan Peele"
+      },
+      "year": 2022,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-20",
+      "title": {
+        "ja": "ポエトリー アグネスの詩",
+        "en": "Poetry"
+      },
+      "director": {
+        "ja": "イ・チャンドン",
+        "en": "Lee Chang-dong"
+      },
+      "year": 2010,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-20",
+      "title": {
+        "ja": "台風クラブ",
+        "en": "Typhoon Club"
+      },
+      "director": {
+        "ja": "相米慎二",
+        "en": "Shinji Sōmai"
+      },
+      "year": 1985,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "個人的にはこれまであまり追っていなかった相米慎二という監督。邦画をもう少し深く知りたいと思って調べると、邦画だけでなくアジア映画を語る上でも大事な存在だと気付かされた。この監督は、恐ろしいほど長いロングショットで有名。今回は、是枝監督も好きな作品として挙げていた台風クラブを鑑賞した。破壊、不安定、制御不能、狂気、エネルギー、子供と大人の狭間にいる思春期のすべてが、この映画にギュッと詰め込まれている。台風が迫るプールや校舎で、彼らが衝動に任せて踊り、歌い、狂う姿を長回しで捉えている。特に、暴風雨の中でグラウンドに飛び出し、半裸になって歌い踊る場面の長回しがすごい。激しい雨と泥にまみれながら、カットを割らずにカメラが動き続けるので、理性を失って踊り続ける集団の熱狂と解放感をこちらも見続けなければいけない。どこか息苦しい。大人から見れば危うく無意味にも思える行動が、本人たちにとっては世界のすべてだったりする。そんな青春のヒリヒリとした空気が見事に表現されており、生々しくも幻想的な世界が広がっている。"
+        ]
+      }
+    },
+    {
+      "date": "2026-04-18",
+      "title": {
+        "ja": "逆転のトライアングル",
+        "en": "Triangle of Sadness"
+      },
+      "director": {
+        "ja": "リューベン・オストルンド",
+        "en": "Ruben Östlund"
+      },
+      "year": 2022,
+      "countries": [
+        "SE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-16",
+      "title": {
+        "ja": "カジノ",
+        "en": "Casino"
+      },
+      "director": {
+        "ja": "マーティン・スコセッシ",
+        "en": "Martin Scorsese"
+      },
+      "year": 1995,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-15",
+      "title": {
+        "ja": "アンゼルム",
+        "en": "Anselm"
+      },
+      "director": {
+        "ja": "ヴィム・ヴェンダース",
+        "en": "Wim Wenders"
+      },
+      "year": 2023,
+      "countries": [
+        "DE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-13",
+      "title": {
+        "ja": "小公女",
+        "en": "Microhabitat"
+      },
+      "director": {
+        "ja": "チョン・ゴウン",
+        "en": "Jeon Go-woon"
+      },
+      "year": 2017,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-12",
+      "title": {
+        "ja": "ナミビアの砂漠",
+        "en": "Desert of Namibia"
+      },
+      "director": {
+        "ja": "山中瑶子",
+        "en": "Yoko Yamanaka"
+      },
+      "year": 2024,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "どこにでもいそうな21歳のカナを、生々しく魅力的に演じ切っていた河合優実がとにかくいい。話し方、仕草、歩き方、あー、こういう子いるよねと思わせる圧倒的なリアルさがある。不確かさの中でもなんとかサバイブしようとしているカナの姿が、なんだか切ない。彼女の心情や背景の説明は極力省き、分からないものは分からないままで終わらせる潔さも清々しい。一緒に映画を楽しんだ友達は見終わったあとカナのメンヘラっぷりに少し疲れていたけれど、僕の頭の中ではキャンプだほい、キャンプだほい〜という歌が希望に満ちて楽しく流れていた。"
+        ]
+      }
+    },
+    {
+      "date": "2026-04-11",
+      "title": {
+        "ja": "イングロリアス・バスターズ",
+        "en": "Inglourious Basterds"
+      },
+      "director": {
+        "ja": "クエンティン・タランティーノ",
+        "en": "Quentin Tarantino"
+      },
+      "year": 2009,
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-11",
+      "title": {
+        "ja": "Sirāt",
+        "en": "Sirāt"
+      },
+      "director": {
+        "ja": "オリヴェル・ラシェ",
+        "en": "Oliver Laxe"
+      },
+      "year": 2025,
+      "countries": [
+        "ES",
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "サーフィンでよく訪れるモロッコが舞台ということもあり、どこか親近感が湧く一作。何より、監督のRaveが大好き！という熱量が画面からしっかり伝わってくる。自然さを出すために、オープニングのダンスシーンは実際のパーティーを再現し、ありのままの空気感を撮影したものらしい。自由を求めていたRaverたちが、最後には強制的に不自由になってしまう皮肉なエンディングが強烈。生々しい音響がとにかく素晴らしく、いつか映画館のリバイバル上映で絶対に体験したい一本。"
+        ]
+      }
+    },
+    {
+      "date": "2026-04-11",
+      "title": {
+        "ja": "EUREKA ユリイカ",
+        "en": "Eureka"
+      },
+      "director": {
+        "ja": "青山真治",
+        "en": "Shinji Aoyama"
+      },
+      "year": 2000,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "役所広司は言わずと知れた名優だが、実は今までその凄さがよく分かっていなかった。けれど本作で、彼の俳優としての圧倒的な存在感に完全に打ちのめされた。うなぎ、CURE、PERFECT DAYSなども素晴らしいが、言葉数が少なく難しいこの役どころは、まさに役所さんじゃないと成立しないと思わせるほどのハマり役。青山真治監督の北九州サーガ(三部作)の他二作、Helpless、Sad Vacationも見ないと。ちなみに、役所さん本人からのHelplessみたいに九州弁で何か1本やりたいという提案がきっかけで、本作も九州が舞台になったらしい。さすがだ。それにしても、3時間30分以上続くセピア色の画面には圧倒される。だからこそ、ラストで急にカラフルになる演出は少しベタに感じてしまった。個人的には、最後までセピアを貫いてほしかった。"
+        ]
+      }
+    },
+    {
+      "date": "2026-04-10",
+      "title": {
+        "ja": "フロリダ・プロジェクト 真夏の魔法",
+        "en": "The Florida Project"
+      },
+      "director": {
+        "ja": "ショーン・ベイカー",
+        "en": "Sean Baker"
+      },
+      "year": 2017,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-10",
+      "title": {
+        "ja": "ドゥ・ザ・ライト・シング",
+        "en": "Do the Right Thing"
+      },
+      "director": {
+        "ja": "スパイク・リー",
+        "en": "Spike Lee"
+      },
+      "year": 1989,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-08",
+      "title": {
+        "ja": "砂の器",
+        "en": "Castle of Sand"
+      },
+      "director": {
+        "ja": "野村芳太郎",
+        "en": "Yoshitarō Nomura"
+      },
+      "year": 1974,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-08",
+      "title": {
+        "ja": "別れる決心",
+        "en": "Decision to Leave"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2022,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-07",
+      "title": {
+        "ja": "No Other Choice",
+        "en": "No Other Choice"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2025,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "diary": {
+        "ja": [
+          "もう一度、No Other Choiceを見る。前回はレイトショーで眠く、集中しきれなかったため、今回は早い時間に近所の映画館Bambiへ。行き当たりばったりで無理のある計画を遂行しようと必死になる、痛々しくも滑稽な主人公・Man-Su。無理やりにでもかつての幸せな家庭のカタチを取り戻そうともがく姿と、彼が手入れしていた盆栽が無理に矯正され、やがてバキッと折れてしまうメタファーが、この家族の状況をあまりにも的確に表現している。パク監督の持ち味がたっぷりと詰まっており、緊張感・映像美・ブラックユーモアが絶妙なバランスで混ざり合っているため、彼の作品をあまり知らない人でも入りやすい一作。ただ、個人的にはあまり映像美以外に目新しさがなく、昔の作品のようにもう少し容赦なく暴力的に振り切ってもよかったのでは、という物足りなさも残る。"
+        ]
+      },
+      "cinema": "bambi"
+    },
+    {
+      "date": "2026-04-06",
+      "title": {
+        "ja": "回路",
+        "en": "Pulse"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2001,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-05",
+      "title": {
+        "ja": "お嬢さん",
+        "en": "The Handmaiden"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2016,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-05",
+      "title": {
+        "ja": "ソナチネ",
+        "en": "Sonatine"
+      },
+      "director": {
+        "ja": "北野武",
+        "en": "Takeshi Kitano"
+      },
+      "year": 1993,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-04",
+      "title": {
+        "ja": "アンダー・ザ・スキン 種の捕食",
+        "en": "Under the Skin"
+      },
+      "director": {
+        "ja": "ジョナサン・グレイザー",
+        "en": "Jonathan Glazer"
+      },
+      "year": 2013,
+      "countries": [
+        "GB"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-04-01",
+      "title": {
+        "ja": "ウェポンズ",
+        "en": "Weapons"
+      },
+      "director": {
+        "ja": "ザック・クレッガー",
+        "en": "Zach Cregger"
+      },
+      "year": 2025,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-28",
+      "title": {
+        "ja": "雨月物語",
+        "en": "Ugetsu"
+      },
+      "director": {
+        "ja": "溝口健二",
+        "en": "Kenji Mizoguchi"
+      },
+      "year": 1953,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-25",
+      "title": {
+        "ja": "Cloud クラウド",
+        "en": "Cloud"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2024,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-23",
+      "title": {
+        "ja": "グランド・ブダペスト・ホテル",
+        "en": "The Grand Budapest Hotel"
+      },
+      "director": {
+        "ja": "ウェス・アンダーソン",
+        "en": "Wes Anderson"
+      },
+      "year": 2014,
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-22",
+      "title": {
+        "ja": "クリーピー 偽りの隣人",
+        "en": "Creepy"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2016,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-21",
+      "title": {
+        "ja": "ファニーゲーム",
+        "en": "Funny Games"
+      },
+      "director": {
+        "ja": "ミヒャエル・ハネケ",
+        "en": "Michael Haneke"
+      },
+      "year": 1997,
+      "countries": [
+        "AT"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-16",
+      "title": {
+        "ja": "ザ・フォール 落下の王国",
+        "en": "The Fall"
+      },
+      "director": {
+        "ja": "ターセム",
+        "en": "Tarsem Singh"
+      },
+      "year": 2006,
+      "countries": [
+        "US",
+        "IN"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-15",
+      "title": {
+        "ja": "トウキョウソナタ",
+        "en": "Tokyo Sonata"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 2008,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-14",
+      "title": {
+        "ja": "恐怖分子",
+        "en": "Terrorizers"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 1986,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-13",
+      "title": {
+        "ja": "82年生まれ、キム・ジヨン",
+        "en": "Kim Ji-young, Born 1982"
+      },
+      "director": {
+        "ja": "キム・ドヨン",
+        "en": "Kim Do-young"
+      },
+      "year": 2019,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-08",
+      "title": {
+        "ja": "悪人",
+        "en": "Villain"
+      },
+      "director": {
+        "ja": "李相日",
+        "en": "Lee Sang-il"
+      },
+      "year": 2010,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-07",
+      "title": {
+        "ja": "シークレット・サンシャイン",
+        "en": "Secret Sunshine"
+      },
+      "director": {
+        "ja": "イ・チャンドン",
+        "en": "Lee Chang-dong"
+      },
+      "year": 2007,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-06",
+      "title": {
+        "ja": "ベイビー・ブローカー",
+        "en": "Broker"
+      },
+      "director": {
+        "ja": "是枝裕和",
+        "en": "Hirokazu Kore-eda"
+      },
+      "year": 2022,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-05",
+      "title": {
+        "ja": "マグノリア",
+        "en": "Magnolia"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 1999,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-03-03",
+      "title": {
+        "ja": "スノーピアサー",
+        "en": "Snowpiercer"
+      },
+      "director": {
+        "ja": "ポン・ジュノ",
+        "en": "Bong Joon Ho"
+      },
+      "year": 2013,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-02-27",
+      "title": {
+        "ja": "No Other Choice",
+        "en": "No Other Choice"
+      },
+      "director": {
+        "ja": "パク・チャヌク",
+        "en": "Park Chan-wook"
+      },
+      "year": 2025,
+      "countries": [
+        "KR"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "metropol"
+    },
+    {
+      "date": "2026-02-19",
+      "title": {
+        "ja": "青春神話",
+        "en": "Rebels of the Neon God"
+      },
+      "director": {
+        "ja": "ツァイ・ミンリャン",
+        "en": "Tsai Ming-liang"
+      },
+      "year": 1992,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-02-18",
+      "title": {
+        "ja": "落下の解剖学",
+        "en": "Anatomy of a Fall"
+      },
+      "director": {
+        "ja": "ジュスティーヌ・トリエ",
+        "en": "Justine Triet"
+      },
+      "year": 2023,
+      "countries": [
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-02-13",
+      "title": {
+        "ja": "めまい",
+        "en": "Vertigo"
+      },
+      "director": {
+        "ja": "アルフレッド・ヒッチコック",
+        "en": "Alfred Hitchcock"
+      },
+      "year": 1958,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-02-11",
+      "title": {
+        "ja": "ヤンヤン 夏の想い出",
+        "en": "Yi Yi"
+      },
+      "director": {
+        "ja": "エドワード・ヤン",
+        "en": "Edward Yang"
+      },
+      "year": 2000,
+      "countries": [
+        "TW",
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-02-09",
+      "title": {
+        "ja": "Rental Family",
+        "en": "Rental Family"
+      },
+      "director": {
+        "ja": "HIKARI",
+        "en": "Hikari"
+      },
+      "year": 2025,
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "where": {
+        "ja": "映画館",
+        "en": "cinema"
+      },
+      "note": null,
+      "cinema": "ufa"
+    },
+    {
+      "date": "2026-02-05",
+      "title": {
+        "ja": "寝ても覚めても",
+        "en": "Asako I & II"
+      },
+      "director": {
+        "ja": "濱口竜介",
+        "en": "Ryusuke Hamaguchi"
+      },
+      "year": 2018,
+      "countries": [
+        "JP",
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-28",
+      "title": {
+        "ja": "ザ・マスター",
+        "en": "The Master"
+      },
+      "director": {
+        "ja": "ポール・トーマス・アンダーソン",
+        "en": "Paul Thomas Anderson"
+      },
+      "year": 2012,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-25",
+      "title": {
+        "ja": "サッド ヴァケイション",
+        "en": "Sad Vacation"
+      },
+      "director": {
+        "ja": "青山真治",
+        "en": "Shinji Aoyama"
+      },
+      "year": 2007,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-23",
+      "title": {
+        "ja": "花様年華",
+        "en": "In the Mood for Love"
+      },
+      "director": {
+        "ja": "ウォン・カーウァイ",
+        "en": "Wong Kar-wai"
+      },
+      "year": 2000,
+      "countries": [
+        "HK"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-22",
+      "title": {
+        "ja": "百年恋歌",
+        "en": "Three Times"
+      },
+      "director": {
+        "ja": "ホウ・シャオシェン",
+        "en": "Hou Hsiao-hsien"
+      },
+      "year": 2005,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-20",
+      "title": {
+        "ja": "CURE",
+        "en": "Cure"
+      },
+      "director": {
+        "ja": "黒沢清",
+        "en": "Kiyoshi Kurosawa"
+      },
+      "year": 1997,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-19",
+      "title": {
+        "ja": "シェルブールの雨傘",
+        "en": "The Umbrellas of Cherbourg"
+      },
+      "director": {
+        "ja": "ジャック・ドゥミ",
+        "en": "Jacques Demy"
+      },
+      "year": 1964,
+      "countries": [
+        "FR"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-16",
+      "title": {
+        "ja": "愛情萬歳",
+        "en": "Vive L'Amour"
+      },
+      "director": {
+        "ja": "ツァイ・ミンリャン",
+        "en": "Tsai Ming-liang"
+      },
+      "year": 1994,
+      "countries": [
+        "TW"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2026-01-15",
+      "title": {
+        "ja": "ドラゴン・タトゥーの女",
+        "en": "The Girl with the Dragon Tattoo"
+      },
+      "director": {
+        "ja": "デヴィッド・フィンチャー",
+        "en": "David Fincher"
+      },
+      "year": 2011,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2025-12-28",
+      "title": {
+        "ja": "ジャッキー・ブラウン",
+        "en": "Jackie Brown"
+      },
+      "director": {
+        "ja": "クエンティン・タランティーノ",
+        "en": "Quentin Tarantino"
+      },
+      "year": 1997,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2025-12-24",
+      "title": {
+        "ja": "ルックバック",
+        "en": "Look Back"
+      },
+      "director": {
+        "ja": "押山清高",
+        "en": "Kiyotaka Oshiyama"
+      },
+      "year": 2024,
+      "countries": [
+        "JP"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    },
+    {
+      "date": "2025-12-20",
+      "title": {
+        "ja": "欲望という名の電車",
+        "en": "A Streetcar Named Desire"
+      },
+      "director": {
+        "ja": "エリア・カザン",
+        "en": "Elia Kazan"
+      },
+      "year": 1951,
+      "countries": [
+        "US"
+      ],
+      "where": {
+        "ja": "家",
+        "en": "home"
+      },
+      "note": null
+    }
+  ],
+  "diarySample": false
+}

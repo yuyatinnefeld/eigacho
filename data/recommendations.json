@@ -1,0 +1,359 @@
+{
+  "schema": 1,
+  "city": "Düsseldorf",
+  "updatedAt": "2026-11-29",
+  "generatedBy": "claude",
+  "sample": false,
+  "note": "2026.11.29時点で公開情報を調べて作成。ドイツの公開日は配給の都合で変わることがある。",
+  "sections": [
+    {
+      "key": "week",
+      "title": "今週映画館で",
+      "sub": "デュッセルドルフ",
+      "picks": [],
+      "en": {
+        "title": "This week in cinemas",
+        "sub": "11.30–12.6 · Düsseldorf"
+      }
+    },
+    {
+      "key": "month",
+      "title": "12月",
+      "sub": "特集と再上映",
+      "picks": [
+        {
+          "title": "回路",
+          "director": "黒沢清",
+          "year": 2001,
+          "countries": [
+            "JP"
+          ],
+          "reason": "特集「Liminal Spaces」の一本。あの世があふれたら、という怖さ",
+          "where": "Black Box · 12.11（金）21:00 · 原語・独字幕",
+          "url": "https://filmmuseum-duesseldorf.de/black-box-kino/kinoprogramm/kinoprogramm/liminal-spaces-grenzerfahrungen/kairo-pulse",
+          "en": {
+            "director": "Kiyoshi Kurosawa",
+            "reason": "From the Liminal Spaces series: what if the afterlife runs out of room",
+            "where": "Black Box · Fri 12.11, 21:00 · original with German subtitles",
+            "title": "Pulse"
+          }
+        },
+        {
+          "title": "狼たちの午後",
+          "director": "シドニー・ルメット",
+          "year": 1975,
+          "countries": [
+            "US"
+          ],
+          "reason": "New Hollywoodの一本。行く予定",
+          "where": "Filmwerkstatt · 12.17（木）20:00 · 原語・独字幕",
+          "url": "https://www.filmwerkstatt-duesseldorf.de/dog-day-afternoon/",
+          "en": {
+            "title": "Dog Day Afternoon",
+            "director": "Sidney Lumet",
+            "reason": "A New Hollywood classic. I'm going",
+            "where": "Filmwerkstatt · Thu 12.17, 20:00 · original with German subtitles"
+          }
+        },
+        {
+          "title": "無防備都市",
+          "director": "ロベルト・ロッセリーニ",
+          "year": 1945,
+          "countries": [
+            "IT"
+          ],
+          "reason": "ネオレアリズモの出発点。22日は解説付き",
+          "where": "Black Box · 12.22（火）20:00 解説付き、12.27（日）12:00",
+          "url": "https://filmmuseum-duesseldorf.de/black-box-kino/kinoprogramm/kinoprogramm/stationen-der-filmgeschichte/roma-citta-aperta-rom-offene-stadt",
+          "en": {
+            "director": "Roberto Rossellini",
+            "reason": "Where neorealism begins. Introduced on the 22nd",
+            "where": "Black Box · Tue 12.22, 20:00 with intro; Sun 12.27, 12:00",
+            "title": "Rome, Open City"
+          }
+        },
+        {
+          "title": "ストーカー",
+          "director": "アンドレイ・タルコフスキー",
+          "year": 1979,
+          "countries": [
+            "SU"
+          ],
+          "reason": "35mmで観るタルコフスキー。163分の「ゾーン」へ",
+          "where": "Black Box · 12.27（日）15:00 · 35mm・ドイツ語吹替",
+          "url": "https://filmmuseum-duesseldorf.de/black-box-kino/kinoprogramm/kinoprogramm/liminal-spaces-grenzerfahrungen/stalker",
+          "en": {
+            "director": "Andrei Tarkovsky",
+            "reason": "Tarkovsky on 35mm. 163 minutes into the Zone",
+            "where": "Black Box · Sun 12.27, 15:00 · 35mm, German dub",
+            "title": "Stalker"
+          }
+        }
+      ],
+      "en": {
+        "title": "December",
+        "sub": "Special and repertory screenings"
+      }
+    },
+    {
+      "key": "winter",
+      "title": "1–2月",
+      "sub": "特集と再上映",
+      "picks": [
+        {
+          "title": "Resurrection",
+          "director": "ビー・ガン",
+          "year": 2025,
+          "countries": [
+            "CN",
+            "FR"
+          ],
+          "reason": "『ロングデイズ・ジャーニー』のビー・ガン。160分の映画の夢",
+          "where": "Bambi · 1.4（月）20:00 Asia Pop",
+          "url": "https://filmkunstkinos.de/filme/resurrection-2025/",
+          "en": {
+            "director": "Bi Gan",
+            "reason": "From the director of Long Day's Journey into Night: a 160-minute dream of cinema",
+            "where": "Bambi · Mon 1.4, 20:00 · Asia Pop"
+          }
+        },
+        {
+          "title": "Vaterland",
+          "director": "パヴェウ・パヴリコフスキ",
+          "year": 2026,
+          "countries": [
+            "PL",
+            "DE",
+            "IT",
+            "FR"
+          ],
+          "reason": "トーマス・マンと娘エリカ、1949年のドイツを旅する白黒のロードムービー。カンヌ監督賞",
+          "where": "UFA-Palast · 1.6（水）11:00、1.8（金）15:00 · Traumkino・ドイツ語",
+          "url": "https://ufa-duesseldorf.de/programm/2294996/",
+          "en": {
+            "director": "Paweł Pawlikowski",
+            "reason": "Thomas and Erika Mann cross Germany in 1949, in black and white. Best Director at Cannes",
+            "where": "UFA-Palast · Wed 1.6, 11:00; Fri 1.8, 15:00 · Traumkino, German",
+            "title": "Fatherland"
+          }
+        },
+        {
+          "title": "レイダース 失われたアーク《聖櫃》",
+          "director": "スティーヴン・スピルバーグ",
+          "year": 1981,
+          "countries": [
+            "US"
+          ],
+          "reason": "「Zurück im Kino」で、もう一度大きなスクリーンに",
+          "where": "UFA-Palast · 1.17（日）20:15 · ドイツ語吹替",
+          "url": "https://ufa-duesseldorf.de/programm/170127/",
+          "en": {
+            "director": "Steven Spielberg",
+            "reason": "Back on the big screen in the Zurück im Kino series",
+            "where": "UFA-Palast · Sun 1.17, 20:15 · German dub",
+            "title": "Raiders of the Lost Ark"
+          }
+        }
+      ],
+      "en": {
+        "title": "Jan–Feb",
+        "sub": "Special and repertory screenings"
+      }
+    },
+    {
+      "key": "spring",
+      "title": "3–5月",
+      "sub": "特集と再上映",
+      "picks": [
+        {
+          "title": "ヤンヤン 夏の想い出",
+          "director": "エドワード・ヤン",
+          "year": 2000,
+          "countries": [
+            "TW",
+            "JP"
+          ],
+          "reason": "公開25周年の4K修復版。173分、家族のすべてが入っている",
+          "where": "Bambi · 3.1（月）20:00 Asia Pop",
+          "url": "https://filmkunstkinos.de/filme/yi-yi-2000/",
+          "en": {
+            "director": "Edward Yang",
+            "reason": "25th-anniversary 4K restoration. 173 minutes with a whole family inside",
+            "where": "Bambi · Mon 3.1, 20:00 · Asia Pop",
+            "title": "Yi Yi"
+          }
+        },
+        {
+          "title": "ブレードランナー ファイナル・カット",
+          "director": "リドリー・スコット",
+          "year": 1982,
+          "countries": [
+            "US"
+          ],
+          "reason": "雨のロサンゼルスを、ファイナル・カットで",
+          "where": "UFA-Palast · 3.14（日）20:15 · ドイツ語吹替",
+          "url": "https://ufa-duesseldorf.de/programm/1496319/",
+          "en": {
+            "director": "Ridley Scott",
+            "reason": "Rainy Los Angeles, in the Final Cut",
+            "where": "UFA-Palast · Sun 3.14, 20:15 · German dub",
+            "title": "Blade Runner: The Final Cut"
+          }
+        },
+        {
+          "title": "パラサイト 半地下の家族",
+          "director": "ポン・ジュノ",
+          "year": 2019,
+          "countries": [
+            "KR"
+          ],
+          "reason": "Asia Popの締めくくり。階段の映画を、もう一度劇場で",
+          "where": "Bambi · 5.3（月）19:00 Asia Pop",
+          "url": "https://filmkunstkinos.de/filme/parasite-2019/",
+          "en": {
+            "director": "Bong Joon Ho",
+            "reason": "The Asia Pop finale. The staircase film, back in a cinema",
+            "where": "Bambi · Mon 5.3, 19:00 · Asia Pop",
+            "title": "Parasite"
+          }
+        },
+        {
+          "title": "インターステラー",
+          "director": "クリストファー・ノーラン",
+          "year": 2014,
+          "countries": [
+            "US"
+          ],
+          "reason": "いちばん大きなスクリーンで観たい宇宙。夜の回は原語版",
+          "where": "UFA-Palast · 5.9（日）16:45 ドイツ語吹替、20:15 原語版",
+          "url": "https://ufa-duesseldorf.de/programm/2102282/",
+          "en": {
+            "director": "Christopher Nolan",
+            "reason": "Space on the biggest screen. The evening show is in English",
+            "where": "UFA-Palast · Sun 5.9, 16:45 German dub; 20:15 original version",
+            "title": "Interstellar"
+          }
+        }
+      ],
+      "en": {
+        "title": "Mar–May",
+        "sub": "Special and repertory screenings"
+      }
+    },
+    {
+      "key": "upcoming",
+      "title": "来年の注目",
+      "sub": "2027年 · 上映館はこれから",
+      "picks": [
+        {
+          "title": "Fjord",
+          "director": "クリスティアン・ムンジウ",
+          "year": 2026,
+          "countries": [
+            "RO",
+            "NO",
+            "FR",
+            "FI",
+            "DK",
+            "SE",
+            "US"
+          ],
+          "reason": "2026年カンヌのパルム・ドール。",
+          "where": "ドイツ公開 1.7 · 上映館未定",
+          "url": "https://www.kino.de/film/fjord--01KSHCVWB0HBWE0XC50JS118G3",
+          "en": {
+            "director": "Cristian Mungiu",
+            "reason": "Palme d'Or, Cannes 2026.",
+            "where": "German release 1.7 · cinemas TBA"
+          }
+        },
+        {
+          "title": "Mr.キム、映画館へ行く",
+          "director": "キム・ドンホ",
+          "year": 2026,
+          "countries": [
+            "KR"
+          ],
+          "reason": "釜山国際映画祭をつくったキム・ドンホが、85歳で初めて撮ったドキュメンタリー",
+          "where": "2027.2.6 公開予定",
+          "url": "https://www.hancinema.net/korean_movie_Mr_p__Kim_Goes_to_the_Cinema.php",
+          "en": {
+            "title": "Mr. Kim Goes to the Cinema",
+            "director": "Kim Dong-ho",
+            "reason": "The first documentary by Kim Dong-ho, founder of the Busan festival, made at 85",
+            "where": "Release planned 2027.2.6"
+          }
+        },
+        {
+          "title": "ハート・アンド・ハート",
+          "director": "三宅唱",
+          "year": 2027,
+          "countries": [
+            "JP"
+          ],
+          "reason": "綾瀬はるか主演。雪深い山形で、元刑事の探偵が女子高校生の死の真相を追う",
+          "where": "日本公開 2027年6月",
+          "url": "https://press.moviewalker.jp/news/article/1461936/",
+          "en": {
+            "title": "Heart and Hurt",
+            "director": "Sho Miyake",
+            "reason": "Haruka Ayase stars as an ex-cop turned detective looking into a schoolgirl's death in snowy Yamagata",
+            "where": "Japan release June 2027"
+          }
+        },
+        {
+          "title": "Ally",
+          "director": "ポン・ジュノ",
+          "year": 2027,
+          "countries": [
+            "KR"
+          ],
+          "reason": "深海の生き物たちを描く、ポン・ジュノ初の長編アニメ",
+          "where": "フランス 2027.7.14 · 韓国 2027年7月",
+          "url": "https://www.screendaily.com/news/bong-joon-hos-ally-sets-south-korea-release-for-july-2027/5220834.article",
+          "en": {
+            "director": "Bong Joon Ho",
+            "reason": "Deep-sea creatures in Bong Joon Ho's first animated feature",
+            "where": "France 2027.7.14 · South Korea July 2027"
+          }
+        },
+        {
+          "title": "What Happens at Night",
+          "director": "マーティン・スコセッシ",
+          "year": 2027,
+          "countries": [
+            "US"
+          ],
+          "reason": "スコセッシの次の一本",
+          "where": "公開日未定",
+          "url": "https://www.worldofreel.com/blog/2026/11/27/the-100-most-anticipated-films-of-2027",
+          "en": {
+            "director": "Martin Scorsese",
+            "reason": "Scorsese's next",
+            "where": "Date TBA"
+          }
+        },
+        {
+          "title": "The Entertainment System Is Down",
+          "director": "リューベン・オストルンド",
+          "year": 2027,
+          "countries": [
+            "SE"
+          ],
+          "reason": "『逆転のトライアングル』のオストルンド、次の風刺劇",
+          "where": "公開日未定",
+          "url": "https://www.worldofreel.com/blog/2026/11/27/the-100-most-anticipated-films-of-2027",
+          "en": {
+            "director": "Ruben Östlund",
+            "reason": "The director of Triangle of Sadness, back with satire",
+            "where": "Date TBA"
+          }
+        }
+      ],
+      "en": {
+        "title": "Next year",
+        "sub": "2027 · cinemas TBA"
+      }
+    }
+  ]
+}

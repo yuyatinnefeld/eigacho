@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "sample": false,
+  "note": "上映帳に載せたのに行けなかった回を、新しい順に書き足していく。あとで観られたら caughtUp を埋める。",
+  "items": [
+    {
+      "date": "2026-11-30",
+      "title": {
+        "ja": "From Inside Out",
+        "en": "From Inside Out"
+      },
+      "director": {
+        "ja": "ヴィム・ヴェンダース",
+        "en": "Wim Wenders"
+      },
+      "year": 2026,
+      "cinema": "Atelier im Savoy",
+      "excuse": {
+        "ja": "チュニジア旅行のため不可",
+        "en": "Couldn't go: trip to Tunisia"
+      },
+      "caughtUp": null,
+      "cinemaId": "atelier"
+    }
+  ]
+}

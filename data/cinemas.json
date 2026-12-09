@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "note": "館帳。id は log.json の cinema と、上映帳の where の書き出し（name）で結びつく。note は一言だけ（空でいい）。",
+  "items": [
+    {
+      "id": "bambi",
+      "name": "Bambi",
+      "area": "Stadtmitte",
+      "note": {
+        "ja": "Klosterstraße、リトルトーキョーの中にある映画館。60年代から続く、この街でいちばん古いアート系映画館のひとつ。内装がかわいくて、星空のような天井を見上げるだけで少し気分が上がる。メインのホールは開館の頃からほとんど変わっていないらしい。部屋は二つだけ。夏は外のフォワイエで、上映の前後にのんびりできる。",
+        "en": "A cinema in Little Tokyo on Klosterstraße. Running since the sixties, it is one of the oldest arthouse cinemas in town. The interior is lovely, and just looking up at the starry ceiling lifts the mood a little. The main hall has barely changed since it opened. Only two screens. In summer there is an outdoor foyer to linger in before and after the film."
+      },
+      "group": {
+        "name": "Düsseldorfer Filmkunstkinos",
+        "url": "https://filmkunstkinos.de/kinos/"
+      }
+    },
+    {
+      "id": "metropol",
+      "name": "Metropol",
+      "area": "Bilk",
+      "note": {
+        "ja": "大きいのはCinerama（107席）だけで、PhantomとSouterrainはどちらも30人以下の小さな部屋。シネコンのような大げささがなく、近所の映画館に寄るような気安さがある。アート系やインディーの新作が中心で、特集上映や原語での上映も多い。",
+        "en": "Only Cinerama (107 seats) is big; Phantom and Souterrain both seat under 30. None of the fuss of a multiplex, more like dropping into the neighbourhood cinema. Mostly new arthouse and indie films, with plenty of special screenings and original-language shows."
+      },
+      "group": {
+        "name": "Düsseldorfer Filmkunstkinos",
+        "url": "https://filmkunstkinos.de/kinos/"
+      }
+    },
+    {
+      "id": "atelier",
+      "name": "Atelier im Savoy",
+      "area": "Stadtmitte",
+      "note": {
+        "ja": "Graf-Adolf-Straße、Savoy劇場の地下にある映画館。1958年にできたSavoyの二つ目のホールとして始まり、デュッセルドルフで最初のアート系映画館になった。トリュフォーやヒッチコックが自分の作品を持って来たこともあるらしい。今も骨のある作品が多く、ときどき俳優や監督があいさつに来る。",
+        "en": "In the basement of the Savoy theatre on Graf-Adolf-Straße. It began as the Savoy's second hall, opened soon after 1958, and became Düsseldorf's first arthouse cinema. Truffaut and Hitchcock once came here with their films. The programme is still demanding, and actors or directors drop by now and then."
+      },
+      "group": {
+        "name": "Düsseldorfer Filmkunstkinos",
+        "url": "https://filmkunstkinos.de/kinos/"
+      }
+    },
+    {
+      "id": "ufa",
+      "name": "UFA-Palast",
+      "area": "Hauptbahnhof",
+      "note": {
+        "ja": "中央駅のすぐそばにある、13スクリーン・約2850席の大きなシネコン。アート系の館とは反対側の場所だけれど、大きなスクリーンで観たい映画はやっぱりここになる。日曜の夜には、昔の名作をかけ直す回もある。",
+        "en": "A big multiplex right by the main station: 13 screens, about 2,850 seats. The opposite of the arthouse cinemas, but anything I want on a really big screen ends up here. On Sunday evenings they sometimes bring old classics back."
+      },
+      "last": true
+    },
+    {
+      "id": "filmwerkstatt",
+      "name": "Filmwerkstatt",
+      "area": "Flingern",
+      "note": {
+        "ja": "インディー作品が中心の小さな館。夏は野外上映で、65人ほどしか入らない。上映中、すぐそばを走る電車の音がときどき聞こえてきて、スクリーンの物語と線路の音がうまく混ざり合う。料金は募金だけ。映画を観に来たというより、街角の小さな場所にみんなで集まって、暗くなるのを待っているような感じがする。",
+        "en": "A small house, mostly indie films. In summer it moves open-air, with room for only about 65 people. During the screening you sometimes hear the trains passing close by, and the story on screen blends with the sound of the tracks. Entry is by donation only. It feels less like going to the cinema than gathering with others at a little spot on a street corner, waiting for it to get dark."
+      }
+    },
+    {
+      "id": "blackbox",
+      "name": "Black Box",
+      "area": "Altstadt · Filmmuseum",
+      "note": {
+        "ja": "映画博物館の中にある、市営の映画館。特集上映やフィルムクラブ、35mmでの上映など、ほかではまず観られない古い作品や珍しい作品がかかる。毎年1月にはEYES ON JAPANという日本映画週間があり、2〜3週間ほど日本映画が上映される。入場は無料で、日本語の原語にドイツ語か英語の字幕が付く。",
+        "en": "The city's cinema in the Filmmuseum. Retrospectives, film clubs and 35mm screenings: old and rare films you would hardly catch anywhere else. Every January there is EYES ON JAPAN, the Japanese film days, with Japanese films shown for two or three weeks. Entry is free, in Japanese with German or English subtitles."
+      }
+    },
+    {
+      "id": "cinema",
+      "name": "Cinema",
+      "area": "Altstadt",
+      "group": {
+        "name": "Düsseldorfer Filmkunstkinos",
+        "url": "https://filmkunstkinos.de/kinos/"
+      },
+      "note": {
+        "ja": "旧市街の細い路地、Schneider-Wibbel-Gasseにある映画館。1957年に「Bali-Kino」という入れ替えなしの映画館として始まった。スクリーンは一つだけで、192席。30人ほど座れる小さなカフェがあって、上映の前に一杯飲める。アート系の新作やプレミアが中心で、バレエやオペラの中継、美術展の映画もかかる。",
+        "en": "A cinema on Schneider-Wibbel-Gasse, a narrow lane in the old town. It began in 1957 as the Bali-Kino, a non-stop cinema. One screen, 192 seats. A small café for about 30 people, good for a drink before the film. Mostly new arthouse releases and premieres, plus ballet and opera broadcasts and exhibition films."
+      }
+    },
+    {
+      "id": "vierlinden",
+      "name": "VierLinden Open Air",
+      "area": "Oberbilk",
+      "group": {
+        "name": "Düsseldorfer Filmkunstkinos",
+        "url": "https://filmkunstkinos.de/kinos/"
+      },
+      "note": {
+        "ja": "ビアガーデン「Vier Linden」でやる夏の野外上映。6月半ばから9月初めまで、ほぼ毎週金曜と土曜に、暗くなったら始まる。席は200ほどで、テーブルと椅子が並ぶ。食べ物は持ち込みできて、飲み物はその場で買う。新作から去年の話題作、古典までかかる。",
+        "en": "Summer open-air screenings at the Vier Linden beer garden. Mid-June to early September, almost every Friday and Saturday, starting at nightfall. About 200 seats at tables and chairs. You can bring your own food; drinks are bought there. New releases, last year's highlights and classics."
+      }
+    }
+  ]
+}

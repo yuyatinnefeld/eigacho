@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "note": "いつかの棚。地域は countries から自動で決まる。source: lineage = 監督帳の系譜から / manual = 自分で書いた理由",
+  "items": [
+    { "id": "the-woman-who-ran", "title": "逃げた女", "director": "ホン・サンス", "year": 2020, "countries": ["KR"], "reason": "ロメールの、その先にある道", "source": "lineage" },
+    { "id": "seven-samurai", "title": "七人の侍", "director": "黒澤明", "year": 1954, "countries": ["JP"], "reason": "207分。体力のある休日に", "source": "manual" },
+    { "id": "cure", "title": "CURE", "director": "黒沢清", "year": 1997, "countries": ["JP"], "reason": "『回路』の前の黒沢清", "source": "lineage" },
+    { "id": "memories-of-murder", "title": "殺人の追憶", "director": "ポン・ジュノ", "year": 2003, "countries": ["KR"], "reason": "『パラサイト』の前のポン・ジュノ", "source": "manual" },
+    { "id": "a-woman-under-the-influence", "title": "こわれゆく女", "director": "ジョン・カサヴェテス", "year": 1974, "countries": ["US"], "reason": "『フェイシズ』の次の一本", "source": "lineage" },
+    { "id": "it-follows", "title": "イット・フォローズ", "director": "デヴィッド・ロバート・ミッチェル", "year": 2014, "countries": ["US"], "reason": "『バーバリアン』の隣に置きたい一本", "source": "manual" },
+    { "id": "first-cow", "title": "ファースト・カウ", "director": "ケリー・ライカート", "year": 2019, "countries": ["US"], "reason": "友だちのおすすめ", "source": "manual" },
+    { "id": "the-green-ray", "title": "緑の光線", "director": "エリック・ロメール", "year": 1986, "countries": ["FR"], "reason": "『偶然と想像』の源流へ", "source": "lineage" },
+    { "id": "fanny-and-alexander", "title": "ファニーとアレクサンデル", "director": "イングマール・ベルイマン", "year": 1982, "countries": ["SE"], "reason": "年の瀬に、長い映画を", "source": "manual" },
+    { "id": "satantango", "title": "サタンタンゴ", "director": "タル・ベーラ", "year": 1994, "countries": ["HU"], "reason": "いつか、7時間の旅を", "source": "manual" }
+  ]
+}

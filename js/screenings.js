@@ -1,0 +1,74 @@
+import { loadData, el, workMeta, showError } from './data.js';
+import { setupI18n, t, pick } from './i18n.js';
+
+let reco = null;
+let pool = [];
+let lastPick = -1;
+
+function filmCard(item) {
+  const where = pick(item, 'where');
+  const url = item.url;
+  return el('article', { class: 'card' },
+    el('span', { class: 'title' }, pick(item, 'title')),
+    el('span', { class: 'meta' }, workMeta(pick(item, 'director'), item.year, item.countries)),
+    el('span', { class: 'reason' }, pick(item, 'reason')),
+    where ? el('span', { class: 'place' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener' }, where) : where) : null,
+  );
+}
+
+function showTonight() {
+  const box = document.getElementById('tonight');
+  if (lastPick < 0) {
+    box.replaceChildren(el('span', { class: 'empty' }, t('tonight.empty')));
+    return;
+  }
+  const { item, section } = pool[lastPick];
+  const where = pick(item, 'where');
+  box.replaceChildren(
+    el('div', { class: 'tonight-pick' },
+      el('span', { class: 'title' }, pick(item, 'title')),
+      el('span', { class: 'meta' }, workMeta(pick(item, 'director'), item.year, item.countries)),
+      el('span', { class: 'chip' }, pick(section, 'title')),
+    ),
+    el('div', { class: 'reason' }, `${pick(item, 'reason')}${where ? ` — ${where}` : ''}`),
+  );
+}
+
+function render() {
+  const sections = reco.sections.filter((s) => s.picks.length > 0);
+
+  document.getElementById('shelves').replaceChildren(...sections.map((s, i) => el('section', { class: i === 0 ? 'shelf cinema' : 'shelf' },
+    el('h2', {}, pick(s, 'title')),
+    pick(s, 'sub') ? el('div', { class: 'sub' }, pick(s, 'sub')) : null,
+    s.picks.map(filmCard),
+  )));
+
+  const updated = reco.updatedAt ? reco.updatedAt.replaceAll('-', '.') : '';
+  document.getElementById('footnote').textContent = updated ? t('updated', updated) : '';
+
+  // 今日の一本：同じ作品が複数の列にあっても一度だけ
+  const seen = new Set();
+  pool = [];
+  for (const s of sections) {
+    for (const p of s.picks) {
+      if (seen.has(p.url || p.title)) continue;
+      seen.add(p.url || p.title);
+      pool.push({ item: p, section: s });
+    }
+  }
+  showTonight();
+}
+
+document.getElementById('pick').addEventListener('click', () => {
+  if (!pool.length) return;
+  let next = Math.floor(Math.random() * pool.length);
+  if (pool.length > 1 && next === lastPick) next = (next + 1) % pool.length;
+  lastPick = next;
+  showTonight();
+});
+
+setupI18n(() => reco && render());
+
+loadData(['recommendations'])
+  .then(({ recommendations }) => { reco = recommendations; render(); })
+  .catch((e) => showError(document.getElementById('shelves'), e));

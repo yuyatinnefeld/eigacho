@@ -1,0 +1,181 @@
+// 映画帳: 日本語 / English の切り替え
+// 選んだ言語はブラウザの localStorage に保存（使えない環境では毎回日本語）。
+
+const KEY = 'eigacho:lang';
+const LANGS = ['ja', 'en'];
+
+const STRINGS = {
+  ja: {
+    brand: '映画帳',
+    'nav.screenings': '上映帳',
+    'nav.rings': '年輪',
+    'nav.seats': '空席',
+    'nav.diary': '覚書',
+    'nav.cinemas': '館帳',
+    'cinemas.doc': '館帳 · 映画帳',
+    'cinemas.title': '館帳',
+    'cinemas.lead': '通っている映画館と、そこで観た映画。',
+    'cinemas.jump': '映画館',
+    'cinemas.watched': '観た',
+    'cinemas.upcoming': 'これから',
+    'cinemas.missed': '空席',
+    'cinemas.groupOf': (n) => `${n}の一館`,
+    'diary.doc': '覚書 · 映画帳',
+    'diary.title': '覚書',
+    'diary.lead': '一作ずつ、観たあとに少しだけ。',
+    'rings.readDiary': '覚書を読む →',
+    'rings.prev': 'ひとつ前の一本',
+    'rings.next': 'ひとつ後の一本',
+    'diary.jump': '季節',
+    'diary.sample': 'いまの覚書は、以前のブログの記事を要約したものです。',
+    'seats.doc': '空席 · 映画帳',
+    'seats.title': '空席',
+    'seats.lead': '上映帳に載せたのに、行けなかった回。',
+    'seats.rowLabel': '空いた席',
+    'seats.legend': (empty, filled) => `空いたままの席 ${empty} · あとで埋まった席 ${filled}`,
+    'seats.filledShort': 'あとで観た',
+    'seats.caught': (date, how) => `→ ${date}、${how}`,
+    'seats.sample': 'いまは仮のデータです。',
+    'nav.label': '映画帳',
+    'lang.label': '言語',
+    'screenings.doc': '上映帳 · 映画帳',
+    'screenings.title': '上映帳',
+    'screenings.lead': 'デュッセルドルフの映画館で、日時の決まっている上映だけ。迷ったら、どれか一本だけ。',
+    'tonight.label': '今日の一本',
+    'tonight.empty': 'ボタンを押すと、上映帳の中から一本だけ選びます。近々の映画情報をチェック',
+    'tonight.button': 'ひとつ選ぶ',
+    updated: (d) => `${d} 更新`,
+    'rings.doc': '年輪 · 映画帳',
+    'rings.title': '年輪',
+    'rings.lead': '一年がひとまわり。観た映画は、その季節の位置に小さな点として残る。',
+    'rings.years': '年を選ぶ',
+    'rings.empty': '点に触れると、その日のひとことが開きます。',
+    'rings.noNote': '（ひとことはまだありません）',
+    'rings.newest': 'いちばん新しい点',
+    'log.summary': '記録',
+    'log.cinema': '映画館',
+    'log.diary': '覚書',
+    'rings.estimated': (y) => `${y}年（日付は推定）`,
+    'log.sample': 'いまは仮のデータです。',
+    'rings.core': 'はじまり',
+    'rings.current': '今年の輪は、まだ描いている途中です。',
+    'rings.past': (y) => `${y}年の輪。年を重ねるほど、木が太くなっていく。`,
+    'rings.aria': (a, b, n) => `${a}年から${b}年までの年輪。観た映画${n}本が日付の位置に点で描かれている`,
+    seasons: ['冬', '春', '夏', '秋'],
+    'about.label': 'このサイトについて',
+    about: 'デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。',
+    error: (m) => `データを読み込めませんでした：${m}`,
+  },
+  en: {
+    brand: 'Eigachō',
+    'nav.screenings': 'Screenings',
+    'nav.rings': 'Rings',
+    'nav.seats': 'Vacant',
+    'nav.diary': 'Notes',
+    'nav.cinemas': 'Cinemas',
+    'cinemas.doc': 'Cinemas · Eigachō',
+    'cinemas.title': 'Cinemas',
+    'cinemas.lead': 'The cinemas I keep going to, and what I saw there.',
+    'cinemas.jump': 'Cinemas',
+    'cinemas.watched': 'Seen',
+    'cinemas.upcoming': 'Coming up',
+    'cinemas.missed': 'Vacant',
+    'cinemas.groupOf': (n) => `One of the ${n}`,
+    'diary.doc': 'Notes · Eigachō',
+    'diary.title': 'Notes',
+    'diary.lead': 'A few lines after each film.',
+    'rings.readDiary': 'Read the note →',
+    'rings.prev': 'Previous film',
+    'rings.next': 'Next film',
+    'diary.jump': 'Seasons',
+    'diary.sample': 'For now, these entries are summaries of my old blog posts.',
+    'seats.doc': 'Vacant · Eigachō',
+    'seats.title': 'Vacant',
+    'seats.lead': 'Screenings I marked and never made it to.',
+    'seats.rowLabel': 'Empty seats',
+    'seats.legend': (empty, filled) => `${empty} still empty · ${filled} filled later`,
+    'seats.filledShort': 'seen later',
+    'seats.caught': (date, how) => `→ ${date}, ${how}`,
+    'seats.sample': 'Placeholder data for now.',
+    'nav.label': 'Eigachō',
+    'lang.label': 'Language',
+    'screenings.doc': 'Screenings · Eigachō',
+    'screenings.title': 'Screenings',
+    'screenings.lead': 'Only screenings with a date and a cinema in Düsseldorf. If in doubt, just pick one.',
+    'tonight.label': "Today's pick",
+    'tonight.empty': "Press the button and one film comes off the list. A quick look at what's on soon.",
+    'tonight.button': 'Pick one',
+    updated: (d) => `Updated ${d}`,
+    'rings.doc': 'Rings · Eigachō',
+    'rings.title': 'Rings',
+    'rings.lead': 'One year, one ring. Every film I saw stays as a small dot where its season fell.',
+    'rings.years': 'Choose a year',
+    'rings.empty': "Tap a dot to open that day's note.",
+    'rings.noNote': '(no note yet)',
+    'rings.newest': 'latest',
+    'log.summary': 'Log',
+    'log.cinema': 'Cinema',
+    'log.diary': 'Notes',
+    'rings.estimated': (y) => `${y} (date estimated)`,
+    'log.sample': 'Placeholder data for now.',
+    'rings.core': 'start',
+    'rings.current': "This year's ring is still being drawn.",
+    'rings.past': (y) => `The ${y} ring. The tree grows a little every year.`,
+    'rings.aria': (a, b, n) => `Tree rings from ${a} to ${b}. ${n} films shown as dots on the days they were seen`,
+    seasons: ['Winter', 'Spring', 'Summer', 'Autumn'],
+    'about.label': 'About this site',
+    about: "A notebook I keep in Düsseldorf, just for my own trips to the cinema. Heavily biased. Incomplete.",
+    error: (m) => `Couldn't load the data: ${m}`,
+  },
+};
+
+let current = (() => {
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (LANGS.includes(saved)) return saved;
+  } catch (e) { /* storage unavailable */ }
+  return 'ja';
+})();
+
+export function lang() { return current; }
+
+export function t(key, ...args) {
+  const value = STRINGS[current][key] ?? STRINGS.ja[key];
+  return typeof value === 'function' ? value(...args) : value;
+}
+
+// 多言語フィールドを読む：{ ja, en } でも、item.en の上書きでも、ただの文字列でも
+export function pick(item, field) {
+  if (current === 'en' && item?.en && item.en[field] != null) return item.en[field];
+  const v = item?.[field];
+  if (v && typeof v === 'object' && !Array.isArray(v)) return v[current] ?? v.ja;
+  return v;
+}
+
+function applyStatic() {
+  document.documentElement.lang = current;
+  for (const node of document.querySelectorAll('[data-i18n]')) {
+    node.textContent = t(node.dataset.i18n);
+  }
+  for (const node of document.querySelectorAll('[data-i18n-label]')) {
+    node.setAttribute('aria-label', t(node.dataset.i18nLabel));
+  }
+  const docKey = document.body.dataset.doc;
+  if (docKey) document.title = t(docKey);
+  for (const btn of document.querySelectorAll('[data-lang]')) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.lang === current));
+  }
+}
+
+export function setupI18n(onChange) {
+  applyStatic();
+  for (const btn of document.querySelectorAll('[data-lang]')) {
+    btn.addEventListener('click', () => {
+      if (btn.dataset.lang === current) return;
+      current = btn.dataset.lang;
+      try { localStorage.setItem(KEY, current); } catch (e) { /* storage unavailable */ }
+      applyStatic();
+      onChange?.();
+    });
+  }
+}

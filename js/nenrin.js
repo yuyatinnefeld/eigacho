@@ -1,0 +1,183 @@
+import { loadData, watchedEntries, el, svgEl, mmdd, showError } from './data.js';
+import { setupI18n, t } from './i18n.js';
+
+const SIZE = 560;
+const C = SIZE / 2;
+const CORE = 50;
+const OUTER = 230;
+
+let logData = null;
+let cinemaNames = {};
+let selectedYear = null;
+let activeKey = null;
+let stepTo = null; // 左右キーで前後の点へ送るための入口（draw のたびに作り直す）
+// 絞り込み：null | 'cinema' | 'diary'（どちらか一つだけ）
+let filter = null;
+const isCinema = (e) => e.where?.ja === '映画館';
+const hasDiary = (e) => Boolean(e.diary);
+const passes = (e) => filter === 'cinema' ? isCinema(e) : filter === 'diary' ? hasDiary(e) : true;
+const dotColor = (e) => hasDiary(e) ? 'yellow' : isCinema(e) ? 'green' : 'amber';
+
+const keyOf = (e) => e.key;
+
+function dayAngle(dateObj) {
+  const start = new Date(dateObj.getFullYear(), 0, 1);
+  const days = (new Date(dateObj.getFullYear() + 1, 0, 1) - start) / 86400000;
+  const doy = (dateObj - start) / 86400000;
+  return -Math.PI / 2 + (doy / days) * Math.PI * 2; // 1月1日が真上、時計回り
+}
+
+function draw() {
+  const entries = watchedEntries(logData);
+  const years = [...new Set(entries.map((e) => e.year))].sort((a, b) => a - b);
+  if (selectedYear === null) selectedYear = years[years.length - 1];
+  // 映画館フィルター中は、輪にも映画館の点だけを描く（年の輪そのものは全件から作る）
+  const visible = entries.filter(passes);
+  const newest = visible[visible.length - 1];
+  const active = visible.find((e) => keyOf(e) === activeKey) || null;
+  const step = (OUTER - CORE) / Math.max(years.length, 1);
+  const radiusOf = (year) => CORE + (years.indexOf(year) + 1) * step;
+
+  const open = (e) => { activeKey = keyOf(e); selectedYear = e.year; draw(); };
+
+  // 年輪
+  const svg = svgEl('svg', {
+    viewBox: `-48 0 ${SIZE + 96} ${SIZE}`,
+    role: 'img',
+    'aria-label': t('rings.aria', years[0], years[years.length - 1], visible.length),
+  });
+  svg.append(svgEl('circle', { cx: C, cy: C, r: OUTER + 20, fill: 'var(--ring-ground)' }));
+  for (const y of years) {
+    svg.append(svgEl('circle', {
+      cx: C, cy: C, r: radiusOf(y), fill: 'none',
+      stroke: 'var(--ring-line)', 'stroke-width': y === selectedYear ? 3 : 1.5,
+    }));
+  }
+  svg.append(svgEl('circle', { cx: C, cy: C, r: CORE, fill: '#E3D6BE' }));
+  svg.append(svgEl('text', { x: C, y: C + 5, 'text-anchor': 'middle', 'font-size': 13, fill: 'var(--muted)' }, t('rings.core')));
+  const [winter, spring, summer, autumn] = t('seasons');
+  const seasonLabels = [[winter, C, 18, 'middle'], [spring, SIZE + 44, C + 5, 'end'], [summer, C, SIZE - 4, 'middle'], [autumn, -44, C + 5, 'start']];
+  for (const [label, x, y, anchor] of seasonLabels) {
+    svg.append(svgEl('text', { x, y, 'text-anchor': anchor, 'font-size': 13, fill: 'var(--muted)' }, label));
+  }
+  for (const y of years) {
+    svg.append(svgEl('text', {
+      x: C - radiusOf(y), y: C + 4, 'text-anchor': 'middle', 'font-size': 12,
+      fill: '#7A6A4E', stroke: 'var(--ring-ground)', 'stroke-width': 4, 'paint-order': 'stroke',
+      'font-weight': y === selectedYear ? 700 : 400,
+    }, String(y)));
+  }
+  // 覚書（黄）＞映画館（緑）＞家の順に上へ。隠れないよう後から描く
+  const rank = { amber: 0, green: 1, yellow: 2 };
+  const drawOrder = visible.slice().sort((a, b) => rank[dotColor(a)] - rank[dotColor(b)]);
+  for (const e of drawOrder) {
+    const a = dayAngle(e.dateObj);
+    const r = radiusOf(e.year);
+    const x = C + Math.cos(a) * r;
+    const y = C + Math.sin(a) * r;
+    const g = svgEl('g', {
+      class: 'dot-btn', role: 'button', tabindex: 0,
+      'aria-label': [e.dateEstimated ? e.year : e.date, e.title, e.director].filter(Boolean).join(' · '),
+      onclick: () => open(e),
+      onkeydown: (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(e); } },
+    });
+    g.append(svgEl('circle', { cx: x, cy: y, r: 16, fill: 'transparent' }));
+    if (e === newest) g.append(svgEl('circle', { cx: x, cy: y, r: 12, fill: 'none', stroke: `var(--${dotColor(e)})`, 'stroke-width': 2 }));
+    g.append(svgEl('circle', {
+      cx: x, cy: y, r: e === active ? 8 : (e.dateEstimated ? 4 : 6),
+      fill: e.year === selectedYear ? `var(--${dotColor(e)})` : `var(--${dotColor(e)}-soft)`,
+      'fill-opacity': e.dateEstimated && e !== active ? 0.6 : 1,
+    }));
+    svg.append(g);
+  }
+  document.getElementById('rings').replaceChildren(svg);
+
+  // ひとこと：点を押したときだけ出す
+  const note = document.getElementById('note');
+  if (active) {
+    note.hidden = false;
+    const parts = [el('div', {}, el('b', {}, active.title), `　${[active.director, active.dateEstimated ? t('rings.estimated', active.year) : active.date.replaceAll('-', '.')].filter(Boolean).join(' · ')}`,
+      active.cinema && cinemaNames[active.cinema] ? [' · ', el('a', { href: `kancho.html#${active.cinema}` }, cinemaNames[active.cinema])] : null)];
+    if (active.note) parts.push(el('div', {}, active.note));
+    if (active.diary) parts.push(el('a', { class: 'note-diary', href: `oboegaki.html#${active.anchor}` }, t('rings.readDiary')));
+    // 前後に送る：点を探しに行かなくても、日付順に一本ずつ移れる
+    const i = visible.indexOf(active);
+    const go = (d, keepFocus) => {
+      const e = visible[i + d];
+      if (!e) return;
+      open(e);
+      if (keepFocus) document.querySelector(`.step-btn[data-d="${d}"]`)?.focus();
+    };
+    stepTo = go;
+    parts.unshift(el('div', { class: 'note-step' },
+      el('button', { type: 'button', class: 'step-btn', 'data-d': -1, 'aria-label': t('rings.prev'), disabled: i <= 0 ? '' : null, onclick: () => go(-1, true) }, '‹'),
+      el('button', { type: 'button', class: 'step-btn', 'data-d': 1, 'aria-label': t('rings.next'), disabled: i >= visible.length - 1 ? '' : null, onclick: () => go(1, true) }, '›'),
+    ));
+    note.replaceChildren(...parts);
+  } else {
+    stepTo = null;
+    note.hidden = true;
+    note.replaceChildren();
+  }
+
+  drawLog(entries);
+}
+
+// ページの一番下の、閉じたままの記録。数や評価は出さない。
+
+function drawLog(entries) {
+  const rows = [];
+  let lastYear = null;
+  const shown = entries.filter(passes);
+  for (const e of shown.slice().reverse()) {
+    if (e.year !== lastYear) {
+      rows.push(el('li', { class: 'log-year' }, String(e.year)));
+      lastYear = e.year;
+    }
+    rows.push(el('li', { class: e.dateEstimated ? 'log-line est' : 'log-line' },
+      e.dateEstimated ? null : el('span', { class: 'log-date' }, mmdd(e.dateObj)),
+      el('span', { class: 'log-title' }, e.diary ? el('a', { href: `oboegaki.html#${e.anchor}` }, e.title) : e.title),
+      el('span', { class: 'log-meta' }, e.director ? `${e.director} · ` : '',
+        e.cinema && cinemaNames[e.cinema] ? el('a', { href: `kancho.html#${e.cinema}` }, cinemaNames[e.cinema]) : e.whereText),
+    ));
+  }
+  document.getElementById('log-list').replaceChildren(...rows);
+  document.getElementById('log-sample').textContent = logData.sample ? t('log.sample') : '';
+}
+
+function setLogOpen(open) {
+  document.getElementById('log-body').hidden = !open;
+  document.getElementById('log-toggle').setAttribute('aria-expanded', String(open));
+}
+
+document.getElementById('log-toggle').addEventListener('click', (ev) => {
+  setLogOpen(ev.currentTarget.getAttribute('aria-expanded') !== 'true');
+});
+
+// 映画館／覚書で絞る。片方を押すともう片方は外れる。押したら記録も開く
+const filterButtons = { cinema: document.getElementById('log-cinema'), diary: document.getElementById('log-diary') };
+for (const [key, btn] of Object.entries(filterButtons)) {
+  btn.addEventListener('click', () => {
+    filter = filter === key ? null : key;
+    for (const [k, b] of Object.entries(filterButtons)) b.setAttribute('aria-pressed', String(filter === k));
+    if (filter) setLogOpen(true);
+    if (logData) draw();
+  });
+}
+
+// 点を開いているあいだは、左右キーでも前後に送れる
+document.addEventListener('keydown', (ev) => {
+  if (!stepTo || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+  if (ev.key === 'ArrowLeft') { ev.preventDefault(); stepTo(-1); }
+  if (ev.key === 'ArrowRight') { ev.preventDefault(); stepTo(1); }
+});
+
+setupI18n(() => logData && draw());
+
+loadData(['log', 'cinemas'])
+  .then((data) => {
+    cinemaNames = Object.fromEntries(data.cinemas.items.map((c) => [c.id, c.name]));
+    logData = data.log; draw();
+  })
+  .catch((e) => showError(document.getElementById('rings'), e));
