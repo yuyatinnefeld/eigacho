@@ -18,8 +18,9 @@
 `fetch` でJSONを読むので、ファイルを直接開くのではなくローカルサーバーを立てる。
 
 ```sh
-python3 -m http.server 8000
-# http://localhost:8000
+make open    # サーバーを起動してブラウザで開く
+make serve   # サーバーだけ（http://localhost:8000、PORT=8080 で変更）
+make check   # data/ のJSONが読めるか確かめる
 ```
 
 ## データ

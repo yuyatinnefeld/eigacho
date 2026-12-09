@@ -32,21 +32,21 @@
   <div class="rings-layout">
     <div class="rings-wrap" id="rings"></div>
     <div class="rings-side">
-      <div class="note-box" id="note" aria-live="polite" hidden></div>
+      <section class="log">
+        <div class="log-bar">
+          <button type="button" class="log-toggle" id="log-toggle" aria-expanded="false" aria-controls="log-body"><span data-i18n="log.summary">記録</span></button>
+          <button type="button" class="log-filter" id="log-cinema" aria-pressed="false" aria-controls="log-body" data-i18n="log.cinema">映画館</button>
+          <button type="button" class="log-filter is-diary" id="log-diary" aria-pressed="false" aria-controls="log-body" data-i18n="log.diary">覚書</button>
+        </div>
+        <div class="note-box" id="note" aria-live="polite" hidden></div>
+        <div id="log-body" hidden>
+          <ol class="log-list" id="log-list"></ol>
+          <p class="footnote" id="log-sample"></p>
+        </div>
+      </section>
     </div>
   </div>
 
-  <section class="log">
-    <div class="log-bar">
-      <button type="button" class="log-toggle" id="log-toggle" aria-expanded="false" aria-controls="log-body"><span data-i18n="log.summary">記録</span></button>
-      <button type="button" class="log-filter" id="log-cinema" aria-pressed="false" aria-controls="log-body" data-i18n="log.cinema">映画館</button>
-      <button type="button" class="log-filter is-diary" id="log-diary" aria-pressed="false" aria-controls="log-body" data-i18n="log.diary">覚書</button>
-    </div>
-    <div id="log-body" hidden>
-      <ol class="log-list" id="log-list"></ol>
-      <p class="footnote" id="log-sample"></p>
-    </div>
-  </section>
   <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
     <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
   </footer>
