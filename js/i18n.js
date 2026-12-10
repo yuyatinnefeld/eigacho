@@ -191,7 +191,14 @@ function applyStatic() {
   }
 }
 
+// 古い /joei.html や /index.html で開かれても、アドレス欄には拡張子を出さない
+function cleanUrl() {
+  const path = location.pathname.replace(/(\/index)?\.html$/, (m, index) => (index ? '/' : ''));
+  if (path !== location.pathname) history.replaceState(history.state, '', path + location.search + location.hash);
+}
+
 export function setupI18n(onChange) {
+  cleanUrl();
   applyStatic();
   for (const btn of document.querySelectorAll('[data-lang]')) {
     btn.addEventListener('click', () => {

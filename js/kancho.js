@@ -51,7 +51,7 @@ function render() {
     pick(c, 'note') ? el('p', { class: 'hall-note' }, pick(c, 'note')) : null,
     group(t('cinemas.watched'), seen.map((e) => el('li', {},
       el('span', { class: 'hall-date' }, dot(e.date)),
-      el('span', { class: 'hall-title' }, e.diary ? el('a', { href: `oboegaki.html#${e.anchor}` }, e.title) : e.title),
+      el('span', { class: 'hall-title' }, e.diary ? el('a', { href: `oboegaki#${e.anchor}` }, e.title) : e.title),
       el('span', { class: 'hall-meta' }, e.director || ''),
     ))),
     group(t('cinemas.upcoming'), upcoming.map((u) => el('li', {},
@@ -60,7 +60,7 @@ function render() {
     ))),
     group(t('cinemas.missed'), missed.map((m) => el('li', {},
       el('span', { class: 'hall-date' }, dot(m.date)),
-      el('span', { class: 'hall-title' }, el('a', { href: 'kuuseki.html' }, pick(m, 'title'))),
+      el('span', { class: 'hall-title' }, el('a', { href: 'kuuseki' }, pick(m, 'title'))),
       el('span', { class: 'hall-meta' }, pick(m, 'excuse')),
     ))),
   )));

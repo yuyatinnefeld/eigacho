@@ -97,9 +97,9 @@ function draw() {
   if (active) {
     note.hidden = false;
     const parts = [el('div', {}, el('b', {}, active.title), `　${[active.director, active.dateEstimated ? t('rings.estimated', active.year) : active.date.replaceAll('-', '.')].filter(Boolean).join(' · ')}`,
-      active.cinema && cinemaNames[active.cinema] ? [' · ', el('a', { href: `kancho.html#${active.cinema}` }, cinemaNames[active.cinema])] : null)];
+      active.cinema && cinemaNames[active.cinema] ? [' · ', el('a', { href: `kancho#${active.cinema}` }, cinemaNames[active.cinema])] : null)];
     if (active.note) parts.push(el('div', {}, active.note));
-    if (active.diary) parts.push(el('a', { class: 'note-diary', href: `oboegaki.html#${active.anchor}` }, t('rings.readDiary')));
+    if (active.diary) parts.push(el('a', { class: 'note-diary', href: `oboegaki#${active.anchor}` }, t('rings.readDiary')));
     // 前後に送る：点を探しに行かなくても、日付順に一本ずつ移れる
     const i = visible.indexOf(active);
     const go = (d, keepFocus) => {
@@ -136,9 +136,9 @@ function drawLog(entries) {
     }
     rows.push(el('li', { class: e.dateEstimated ? 'log-line est' : 'log-line' },
       e.dateEstimated ? null : el('span', { class: 'log-date' }, mmdd(e.dateObj)),
-      el('span', { class: 'log-title' }, e.diary ? el('a', { href: `oboegaki.html#${e.anchor}` }, e.title) : e.title),
+      el('span', { class: 'log-title' }, e.diary ? el('a', { href: `oboegaki#${e.anchor}` }, e.title) : e.title),
       el('span', { class: 'log-meta' }, e.director ? `${e.director} · ` : '',
-        e.cinema && cinemaNames[e.cinema] ? el('a', { href: `kancho.html#${e.cinema}` }, cinemaNames[e.cinema]) : e.whereText),
+        e.cinema && cinemaNames[e.cinema] ? el('a', { href: `kancho#${e.cinema}` }, cinemaNames[e.cinema]) : e.whereText),
     ));
   }
   document.getElementById('log-list').replaceChildren(...rows);
