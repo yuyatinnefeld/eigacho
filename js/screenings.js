@@ -37,10 +37,10 @@ function showTonight() {
 function render() {
   const sections = reco.sections.filter((s) => s.picks.length > 0);
 
-  document.getElementById('shelves').replaceChildren(...sections.map((s, i) => el('section', { class: i === 0 ? 'shelf cinema' : 'shelf' },
-    el('h2', {}, pick(s, 'title')),
+  document.getElementById('shelves').replaceChildren(...sections.map((s) => el('section', { class: 'shelf' },
+    el('h2', { class: 'rule' }, pick(s, 'title')),
     pick(s, 'sub') ? el('div', { class: 'sub' }, pick(s, 'sub')) : null,
-    s.picks.map(filmCard),
+    el('div', { class: 'picks' }, s.picks.map(filmCard)),
   )));
 
   const updated = reco.updatedAt ? reco.updatedAt.replaceAll('-', '.') : '';

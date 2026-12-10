@@ -3,47 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>上映帳 · 映画帳</title>
-<meta name="description" content="デュッセルドルフの映画館で、日時の決まっている上映だけを集めた帳面。">
+<title>映画帳</title>
+<meta name="description" content="デュッセルドルフで映画を観に行くためにつけている帳面。上映の予定と、観た映画の記録。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-doc="screenings.doc">
-<main class="page">
+<body data-doc="home.doc">
+<header class="top">
   <nav class="nav" data-i18n-label="nav.label" aria-label="映画帳">
-    <a class="brand" href="index.html" data-i18n="brand">映画帳</a>
-    <a href="index.html" aria-current="page" data-i18n="nav.screenings">上映帳</a><span class="dot" aria-hidden="true">·</span>
-    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span class="dot" aria-hidden="true">·</span>
-    <a href="nenrin.html" data-i18n="nav.rings">年輪</a><span class="dot" aria-hidden="true">·</span>
-    <a href="kuuseki.html" data-i18n="nav.seats">空席</a><span class="dot" aria-hidden="true">·</span>
+    <a href="index.html" aria-current="page" data-i18n="brand">映画帳</a>
+    <a href="joei.html" data-i18n="nav.screenings">上映帳</a>
+    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a>
+    <a href="nenrin.html" data-i18n="nav.rings">年輪</a>
+    <a href="kuuseki.html" data-i18n="nav.seats">空席</a>
     <a href="oboegaki.html" data-i18n="nav.diary">覚書</a>
     <span class="lang" role="group" data-i18n-label="lang.label" aria-label="言語">
-      <button type="button" data-lang="ja" aria-pressed="true">JP</button><span class="dot" aria-hidden="true">·</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="true">JP</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
     </span>
   </nav>
-  <h1 data-i18n="screenings.title">上映帳</h1>
-  <p class="lead" data-i18n="screenings.lead">デュッセルドルフの映画館で、日時の決まっている上映だけ。迷ったら、どれか一本だけ。</p>
+</header>
+<main class="wrap">
+  <header class="hero home-hero">
+    <h1 data-i18n="brand">映画帳</h1>
+    <p class="lead" data-i18n="home.lead">デュッセルドルフの映画館をめぐる、私的な映画帳。</p>
+  </header>
 
-  <section class="tonight" aria-labelledby="tonight-label">
-    <div class="tonight-head">
-      <span class="label" id="tonight-label" data-i18n="tonight.label">今日の一本</span>
-    </div>
-    <div class="tonight-body" id="tonight" aria-live="polite"></div>
-    <button type="button" class="button" id="pick" data-i18n="tonight.button">ひとつ選ぶ</button>
-  </section>
-
-  <div class="shelves" id="shelves"></div>
-
-  <p class="footnote" id="footnote"></p>
-  <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
-    <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
-  </footer>
+  <nav data-i18n-label="map.label" aria-label="このサイトのページ">
+    <ul class="toc">
+      <li><a href="joei.html"><span class="toc-name" data-i18n="nav.screenings">上映帳</span><span class="toc-copy" data-i18n="home.screenings">今月と来月の上映予定。</span><span class="toc-go" aria-hidden="true">→</span></a></li>
+      <li><a href="kancho.html"><span class="toc-name" data-i18n="nav.cinemas">館帳</span><span class="toc-copy" data-i18n="home.cinemas">通っている映画館と、そこで観た映画たち。</span><span class="toc-go" aria-hidden="true">→</span></a></li>
+      <li><a href="nenrin.html"><span class="toc-name" data-i18n="nav.rings">年輪</span><span class="toc-copy" data-i18n="home.rings">観た映画を、一年の輪に。</span><span class="toc-go" aria-hidden="true">→</span></a></li>
+      <li><a href="oboegaki.html"><span class="toc-name" data-i18n="nav.diary">覚書</span><span class="toc-copy" data-i18n="home.diary">観たあとに、少しだけ残すメモ。</span><span class="toc-go" aria-hidden="true">→</span></a></li>
+      <li><a href="kuuseki.html"><span class="toc-name" data-i18n="nav.seats">空席</span><span class="toc-copy" data-i18n="home.seats">行けなかった映画も、残しておく。</span><span class="toc-go" aria-hidden="true">→</span></a></li>
+    </ul>
+  </nav>
 </main>
-<script type="module" src="js/screenings.js"></script>
+<footer class="foot">
+  <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
+</footer>
+<script type="module">
+  import { setupI18n } from './js/i18n.js';
+  setupI18n();
+</script>
 </body>
 </html>

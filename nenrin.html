@@ -7,27 +7,31 @@
 <meta name="description" content="一年をひとまわりの年輪にして、観た映画を季節の位置に残す。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-doc="rings.doc">
-<main class="page">
+<header class="top">
   <nav class="nav" data-i18n-label="nav.label" aria-label="映画帳">
-    <a class="brand" href="index.html" data-i18n="brand">映画帳</a>
-    <a href="index.html" data-i18n="nav.screenings">上映帳</a><span class="dot" aria-hidden="true">·</span>
-    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span class="dot" aria-hidden="true">·</span>
-    <a href="nenrin.html" aria-current="page" data-i18n="nav.rings">年輪</a><span class="dot" aria-hidden="true">·</span>
-    <a href="kuuseki.html" data-i18n="nav.seats">空席</a><span class="dot" aria-hidden="true">·</span>
+    <a href="index.html" data-i18n="brand">映画帳</a>
+    <a href="joei.html" data-i18n="nav.screenings">上映帳</a>
+    <a href="kancho.html" data-i18n="nav.cinemas">館帳</a>
+    <a href="nenrin.html" aria-current="page" data-i18n="nav.rings">年輪</a>
+    <a href="kuuseki.html" data-i18n="nav.seats">空席</a>
     <a href="oboegaki.html" data-i18n="nav.diary">覚書</a>
     <span class="lang" role="group" data-i18n-label="lang.label" aria-label="言語">
-      <button type="button" data-lang="ja" aria-pressed="true">JP</button><span class="dot" aria-hidden="true">·</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="true">JP</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
     </span>
   </nav>
-  <h1 data-i18n="rings.title">年輪</h1>
-  <p class="lead" data-i18n="rings.lead">一年がひとまわり。観た映画は、その季節の位置に小さな点として残る。</p>
+</header>
+<main class="wrap">
+  <header class="hero">
+    <h1 data-i18n="rings.title">年輪</h1>
+    <p class="lead" data-i18n="rings.lead">一年がひとまわり。観た映画は、その季節の位置に小さな点として残る。</p>
+  </header>
 
   <div class="rings-layout">
     <div class="rings-wrap" id="rings"></div>
@@ -47,10 +51,20 @@
     </div>
   </div>
 
-  <footer class="about" data-i18n-label="about.label" aria-label="このサイトについて">
-    <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
-  </footer>
 </main>
+<footer class="foot">
+  <nav class="sitemap" data-i18n-label="map.label" aria-label="このサイトのページ">
+    <p class="sitemap-h" data-i18n="map.label">このサイトのページ</p>
+    <ul>
+      <li><a href="joei.html" data-i18n="nav.screenings">上映帳</a><span data-i18n="map.screenings">デュッセルドルフで日時の決まっている上映と、今日の一本</span></li>
+      <li><a href="kancho.html" data-i18n="nav.cinemas">館帳</a><span data-i18n="map.cinemas">通っている映画館と、そこで観た映画たち</span></li>
+      <li><a href="nenrin.html" data-i18n="nav.rings">年輪</a><span data-i18n="map.rings">観た映画を、一年ひとまわりの輪に残す</span></li>
+      <li><a href="kuuseki.html" data-i18n="nav.seats">空席</a><span data-i18n="map.seats">行けなかった上映の記録</span></li>
+      <li><a href="oboegaki.html" data-i18n="nav.diary">覚書</a><span data-i18n="map.diary">観たあとに少しだけ書いた覚書</span></li>
+    </ul>
+  </nav>
+  <p data-i18n="about">デュッセルドルフに住む自分が映画を観に行くために勝手につけている帳面です。かなり偏っています。抜けもあります。</p>
+</footer>
 <script type="module" src="js/nenrin.js"></script>
 </body>
 </html>

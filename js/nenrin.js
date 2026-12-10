@@ -16,7 +16,7 @@ let filter = null;
 const isCinema = (e) => e.where?.ja === '映画館';
 const hasDiary = (e) => Boolean(e.diary);
 const passes = (e) => filter === 'cinema' ? isCinema(e) : filter === 'diary' ? hasDiary(e) : true;
-const dotColor = (e) => hasDiary(e) ? 'yellow' : isCinema(e) ? 'green' : 'amber';
+const dotColor = (e) => hasDiary(e) ? 'green' : isCinema(e) ? 'leaf' : 'yellow';
 
 const keyOf = (e) => e.key;
 
@@ -53,7 +53,7 @@ function draw() {
       stroke: 'var(--ring-line)', 'stroke-width': y === selectedYear ? 3 : 1.5,
     }));
   }
-  svg.append(svgEl('circle', { cx: C, cy: C, r: CORE, fill: '#E3D6BE' }));
+  svg.append(svgEl('circle', { cx: C, cy: C, r: CORE, fill: 'var(--brown-wash)' }));
   svg.append(svgEl('text', { x: C, y: C + 5, 'text-anchor': 'middle', 'font-size': 13, fill: 'var(--muted)' }, t('rings.core')));
   const [winter, spring, summer, autumn] = t('seasons');
   const seasonLabels = [[winter, C, 18, 'middle'], [spring, SIZE + 44, C + 5, 'end'], [summer, C, SIZE - 4, 'middle'], [autumn, -44, C + 5, 'start']];
@@ -63,12 +63,12 @@ function draw() {
   for (const y of years) {
     svg.append(svgEl('text', {
       x: C - radiusOf(y), y: C + 4, 'text-anchor': 'middle', 'font-size': 12,
-      fill: '#7A6A4E', stroke: 'var(--ring-ground)', 'stroke-width': 4, 'paint-order': 'stroke',
+      fill: 'var(--brown)', stroke: 'var(--ring-ground)', 'stroke-width': 4, 'paint-order': 'stroke',
       'font-weight': y === selectedYear ? 700 : 400,
     }, String(y)));
   }
-  // 覚書（黄）＞映画館（緑）＞家の順に上へ。隠れないよう後から描く
-  const rank = { amber: 0, green: 1, yellow: 2 };
+  // 覚書（深緑）＞映画館（緑）＞家（黄）の順に上へ。隠れないよう後から描く
+  const rank = { yellow: 0, leaf: 1, green: 2 };
   const drawOrder = visible.slice().sort((a, b) => rank[dotColor(a)] - rank[dotColor(b)]);
   for (const e of drawOrder) {
     const a = dayAngle(e.dateObj);
