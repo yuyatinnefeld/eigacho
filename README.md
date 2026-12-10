@@ -5,8 +5,7 @@
 
 | ページ | ファイル | 中身 |
 |---|---|---|
-| 映画帳 | `index.html` | メインページ。各ページへの入口 |
-| 上映帳 | `joei.html` | デュッセルドルフの映画館で日時の決まっている上映だけ。それと、来年の注目作。「今日の一本」 |
+| 上映帳 | `index.html` | デュッセルドルフの映画館で日時の決まっている上映だけ。それと、来年の注目作。「今日の一本」 |
 | 年輪 | `nenrin.html` | 一年を一周の輪にして、観た日に点を打つ。一番下に、閉じたままの記録 |
 | 覚書 | `oboegaki.html` | 一作ごとの映画の覚書。記録に `diary` を書いた作品だけが、季節ごとに並ぶ |
 | 館帳 | `kancho.html` | 通っている映画館ごとに、観た映画（記録の `cinema`）・これから（上映帳の `where` の書き出しが館の名前）・空席（`cinemaId`）を並べる |
@@ -42,9 +41,3 @@ make check   # data/ のJSONが読めるか確かめる
 ## 上映帳の更新
 
 `docs/reco-agent.md` に、エージェントに任せる場合の手順がある。
-
-## デプロイ
-
-`.github/workflows/pages.yml` が、pushのたびにGitHub Pagesにデプロイする。
-リポジトリの Settings → Pages で Source を「GitHub Actions」にしておく。
-独自ドメインを使う場合は Settings → Pages の Custom domain に設定する。
