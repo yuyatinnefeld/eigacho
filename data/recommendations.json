@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "city": "Düsseldorf",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-10",
   "generatedBy": "claude",
   "sample": false,
   "note": "2026.11.29時点で公開情報を調べて作成。ドイツの公開日は配給の都合で変わることがある。",
@@ -135,6 +135,41 @@
             "reason": "Thomas and Erika Mann cross Germany in 1949, in black and white. Best Director at Cannes",
             "where": "UFA-Palast · Wed 1.6, 11:00; Fri 1.8, 15:00 · Traumkino, German",
             "title": "Fatherland"
+          }
+        },
+        {
+          "title": "PERFECT DAYS",
+          "director": "ヴィム・ヴェンダース",
+          "year": 2023,
+          "countries": [
+            "JP",
+            "DE"
+          ],
+          "reason": "EYES ON JAPANの一本。東京の公衆トイレ清掃員の、静かな毎日",
+          "where": "Black Box · 1.8（金）18:00、20:00",
+          "url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html#perfect-days",
+          "en": {
+            "title": "Perfect Days",
+            "director": "Wim Wenders",
+            "reason": "Part of EYES ON JAPAN: the quiet days of a Tokyo toilet cleaner",
+            "where": "Black Box · Fri 1.8, 18:00 and 20:00"
+          }
+        },
+        {
+          "title": "沼影市民プール",
+          "director": "太田信吾",
+          "year": 2025,
+          "countries": [
+            "JP"
+          ],
+          "reason": "閉鎖される市民プールを見つめた、80分のドキュメンタリー",
+          "where": "Black Box · 1.9（土）19:00、Haus der Universität · 1.22（金）18:00 · 原語・英字幕",
+          "url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html#numakage-public-pool",
+          "en": {
+            "title": "Numakage Public Pool",
+            "director": "Shingo Ota",
+            "reason": "An 80-minute documentary on a public pool facing closure",
+            "where": "Black Box · Sat 1.9, 19:00; Haus der Universität · Fri 1.22, 18:00 · original with English subtitles"
           }
         },
         {
