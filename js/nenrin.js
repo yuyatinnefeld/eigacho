@@ -27,6 +27,17 @@ function dayAngle(dateObj) {
   return -Math.PI / 2 + (doy / days) * Math.PI * 2; // 1月1日が真上、時計回り
 }
 
+// 手で引いたような、わずかに歪んだ円（樹皮と木目用。点を置く年の輪は正円のまま）
+function wobbly(r, amp, phase) {
+  const pts = [];
+  for (let i = 0; i < 120; i++) {
+    const a = (i / 120) * Math.PI * 2;
+    const d = r + amp * (Math.sin(3 * a + phase) * 0.6 + Math.sin(7 * a + phase * 2.3) * 0.4);
+    pts.push(`${(C + Math.cos(a) * d).toFixed(1)},${(C + Math.sin(a) * d).toFixed(1)}`);
+  }
+  return `M${pts.join('L')}Z`;
+}
+
 function draw() {
   const entries = watchedEntries(logData);
   const years = [...new Set(entries.map((e) => e.year))].sort((a, b) => a - b);
@@ -46,15 +57,20 @@ function draw() {
     role: 'img',
     'aria-label': t('rings.aria', years[0], years[years.length - 1], visible.length),
   });
-  svg.append(svgEl('circle', { cx: C, cy: C, r: OUTER + 20, fill: 'var(--ring-ground)' }));
+  // 切り株：樹皮、木肌、木目の順に重ねる
+  svg.append(svgEl('path', { d: wobbly(OUTER + 22, 4, 1), fill: 'var(--bark)' }));
+  svg.append(svgEl('path', { d: wobbly(OUTER + 11, 2.5, 2), fill: 'var(--ring-ground)' }));
+  for (let r = CORE + 12, i = 0; r < OUTER + 6; r += 13, i++) {
+    svg.append(svgEl('path', { d: wobbly(r, 3, i * 0.7), fill: 'none', stroke: 'var(--ring-grain)', 'stroke-width': i % 3 === 0 ? 2.5 : 1 }));
+  }
   for (const y of years) {
     svg.append(svgEl('circle', {
       cx: C, cy: C, r: radiusOf(y), fill: 'none',
       stroke: 'var(--ring-line)', 'stroke-width': y === selectedYear ? 3 : 1.5,
     }));
   }
-  svg.append(svgEl('circle', { cx: C, cy: C, r: CORE, fill: 'var(--brown-wash)' }));
-  svg.append(svgEl('text', { x: C, y: C + 5, 'text-anchor': 'middle', 'font-size': 13, fill: 'var(--muted)' }, t('rings.core')));
+  svg.append(svgEl('circle', { cx: C, cy: C, r: CORE, fill: 'var(--ring-core)' }));
+  svg.append(svgEl('text', { x: C, y: C + 5, 'text-anchor': 'middle', 'font-size': 13, fill: 'var(--ink)' }, t('rings.core')));
   const [winter, spring, summer, autumn] = t('seasons');
   const seasonLabels = [[winter, C, 18, 'middle'], [spring, SIZE + 44, C + 5, 'end'], [summer, C, SIZE - 4, 'middle'], [autumn, -44, C + 5, 'start']];
   for (const [label, x, y, anchor] of seasonLabels) {
@@ -87,6 +103,7 @@ function draw() {
       cx: x, cy: y, r: e === active ? 8 : (e.dateEstimated ? 4 : 6),
       fill: e.year === selectedYear ? `var(--${dotColor(e)})` : `var(--${dotColor(e)}-soft)`,
       'fill-opacity': e.dateEstimated && e !== active ? 0.6 : 1,
+      stroke: 'var(--white)', 'stroke-width': e === active ? 2.5 : 1,
     }));
     svg.append(g);
   }

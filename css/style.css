@@ -29,8 +29,11 @@
   --leaf-ink: #2F6B34;
   --leaf-wash: #E8F1E4;
 
-  --ring-ground: #EFEDE5;
-  --ring-line: #BFA68A;
+  --ring-ground: #EBD9B4;
+  --ring-grain: #D9C08F;
+  --ring-line: #8A6540;
+  --ring-core: #CDA977;
+  --bark: #5C4330;
 
   --serif: 'Noto Serif JP', serif;
   --sans: 'Noto Sans JP', system-ui, sans-serif;
@@ -60,7 +63,7 @@ a:hover { color: var(--yellow-ink); }
 .lang { display: inline-flex; }
 .lang button {
   position: relative; min-width: 40px; padding: 4px 8px; border: 0; background: none; cursor: pointer;
-  font: inherit; font-weight: 700; color: var(--yellow-ink);
+  font: inherit; font-weight: 700; color: var(--ink);
 }
 
 /* 見出し */
@@ -74,24 +77,32 @@ a:hover { color: var(--yellow-ink); }
   color: var(--yellow-ink); border-bottom: 1px solid var(--yellow);
 }
 
-/* メインページ：目次。行のどこを押しても開く */
+/* メインページ：目次。色つきのカードを少し傾けて並べる */
 .home-hero { padding: 64px 0 16px; }
-.toc { margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--yellow); }
-.toc a {
-  display: grid; grid-template-columns: 7em minmax(0, 1fr) auto; gap: 4px 20px; align-items: center;
-  padding: 18px 12px; border-bottom: 1px solid var(--hair); background: #FEFBF0; color: var(--ink); text-decoration: none;
+.cards { margin: 32px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+.cards li { display: flex; }
+.cards li:nth-child(odd) { rotate: -0.8deg; }
+.cards li:nth-child(even) { rotate: 0.8deg; }
+.cards a {
+  position: relative; overflow: hidden; width: 100%; min-height: 260px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 10px;
+  padding: 24px; border: 2px solid #3A342C; border-radius: 24px; background: var(--card); color: #1F1B16; text-decoration: none;
+  box-shadow: 6px 6px 0 #3A342C; transition: translate .15s, box-shadow .15s;
 }
-.toc a:hover { background: #FCF7E4; color: var(--ink); }
-.toc-name { font-family: var(--serif); font-size: 26px; line-height: 1.4; }
-.toc-copy { font-family: var(--serif); font-size: 15px; color: var(--sub); }
-.toc-go { color: var(--yellow-ink); font-size: 18px; transition: transform .15s; }
-.toc a:hover .toc-go { transform: translateX(4px); }
+.cards a:hover { color: #1F1B16; translate: -2px -2px; box-shadow: 8px 8px 0 #3A342C; }
+.cards a:active { translate: 4px 4px; box-shadow: 2px 2px 0 #3A342C; }
+.card-mark {
+  position: absolute; top: 18px; right: 18px; width: 92px; height: 92px; display: grid; place-items: center;
+  border: 2px solid #3A342C; border-radius: 50%; background: var(--white); font-size: 46px; font-weight: 700; rotate: 8deg; transition: rotate .2s;
+}
+.cards a:hover .card-mark { rotate: -8deg; }
+.card-name { margin-top: 104px; font-size: 32px; font-weight: 700; line-height: 1.3; }
+.card-copy { font-size: 15px; font-weight: 500; line-height: 1.8; }
+.card-go { align-self: flex-end; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: #3A342C; color: var(--white); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .cards a, .card-mark { transition: none; } }
 @media (max-width: 640px) {
   .home-hero { padding-top: 40px; }
-  .toc a { grid-template-columns: minmax(0, 1fr) auto; padding: 14px 10px; }
-  .toc-name { font-size: 22px; }
-  .toc-copy { grid-column: 1; grid-row: 2; font-size: 14px; }
-  .toc-go { grid-column: 2; grid-row: 1 / span 2; }
+  .cards { gap: 24px; }
+  .cards a { min-height: 220px; }
 }
 
 /* 上映帳：今日の一本 */
@@ -124,13 +135,23 @@ a:hover { color: var(--yellow-ink); }
 .card .reason { margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.7; }
 .card .place { margin-top: 6px; font-size: 13px; }
 
+/* 上映帳：館帳と同じ縁と影。棚は緑・茶・黄を順に使う */
+.tonight, #shelves .shelf { border: 2px solid #3A342C; border-radius: 20px; box-shadow: 5px 5px 0 #3A342C; }
+.tonight { background: #93AD72; }
+.tonight .label, .tonight .empty, .tonight .meta { color: var(--ink); }
+.tonight .button { background: #3A342C; }
+#shelves .shelf { margin-top: 28px; padding: 0 20px 4px; overflow: hidden; background: var(--white); }
+#shelves .rule { margin: 0 -20px; padding: 14px 20px; border-bottom: 2px solid #3A342C; background: var(--card); color: var(--ink); }
+#shelves .shelf:nth-child(3n+1) { --card: #C4936A; }
+#shelves .shelf:nth-child(3n+2) { --card: #D9B352; }
+#shelves .shelf:nth-child(3n) { --card: #93AD72; }
+
 /* ページ内の行き先（館帳・覚書） */
 .season-jump { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
 .season-jump a {
   display: inline-flex; align-items: center; padding: 6px 14px; border: 1px solid var(--field); border-radius: 999px;
   background: var(--white); font-size: 14px; color: var(--ink); text-decoration: none;
 }
-#cinema-jump a { border-color: var(--yellow-hair); background: var(--yellow-wash); }
 .season-jump a:hover { border-color: var(--yellow); color: var(--yellow-ink); }
 
 /* 年輪：輪の右に、ボタンと記録 */
@@ -247,6 +268,15 @@ a:hover { color: var(--yellow-ink); }
 .hall-title { color: var(--ink); }
 .hall-meta { font-size: 13px; color: var(--sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+/* 館帳：トップと同じ緑・茶・黄を順に使い、館ごとにカードにする */
+#halls .hall { margin-top: 28px; padding: 0 20px 12px; overflow: hidden; border: 2px solid #3A342C; border-radius: 20px; background: var(--white); box-shadow: 5px 5px 0 #3A342C; }
+#halls .hall h2 { margin: 0 -20px 8px; padding: 14px 20px; border-bottom: 2px solid #3A342C; background: var(--card); font-weight: 600; }
+#halls .hall-area { color: var(--ink); }
+#cinema-jump a { border: 1.5px solid #3A342C; background: var(--card); color: var(--ink); font-weight: 500; }
+#halls .hall:nth-child(3n+1), #cinema-jump a:nth-child(3n+1) { --card: #C4936A; }
+#halls .hall:nth-child(3n+2), #cinema-jump a:nth-child(3n+2) { --card: #D9B352; }
+#halls .hall:nth-child(3n), #cinema-jump a:nth-child(3n) { --card: #93AD72; }
+
 /* フッター：画面の幅いっぱい。ページの一覧と一行説明 */
 .foot { margin-top: 48px; padding: 28px 24px 40px; background: #FCF7E4; border-top: 1px solid var(--yellow-hair); font-size: 13px; line-height: 1.9; color: var(--sub); }
 .foot p { margin: 0; }
@@ -257,12 +287,39 @@ a:hover { color: var(--yellow-ink); }
 .sitemap li a { margin-right: 8px; color: var(--ink); text-decoration: none; font-weight: 500; }
 .sitemap li a:hover { color: var(--yellow-ink); }
 
+/* 年輪・空席・覚書：館帳、上映帳と同じ縁と影 */
+.note-box { border: 2px solid #3A342C; border-radius: 20px; box-shadow: 5px 5px 0 #3A342C; }
+
+.log-toggle, .log-filter { border-width: 2px; }
+.log-toggle { border-color: #3A342C; background: #D9B352; color: var(--ink); }
+.log-toggle:hover { background: #C4936A; }
+
+/* 空席：緑の客席 */
+.seat-row { padding: 24px 20px; border: 2.5px solid var(--ink); border-radius: 12px; background: #93AD72; }
+.seat { border-color: #3A342C; background: var(--white); }
+.seat::after, .seat.filled::after { background: #3A342C; }
+.seat:hover { border-color: var(--brown); }
+.seat.filled { border-color: #3A342C; background: #C4936A; }
+.seat.active { outline-color: #3A342C; }
+.missed-list { border-top: 0; }
+.missed-list li { margin-top: 12px; padding: 16px 20px; border: 2.5px solid var(--ink); border-radius: 12px; background: var(--white); }
+
+/* 覚書：季節の見出しは色の札、一作ごとにカード */
+.diary-season { width: fit-content; margin: 36px 0 4px; padding: 6px 18px; border: 2px solid #3A342C; border-radius: 999px; background: var(--card); color: var(--ink); }
+.diary .entry { margin-top: 12px; padding: 0 20px; border: 2.5px solid var(--ink); border-radius: 12px; background: var(--white); }
+.diary .entry.is-target { background: var(--green-wash); padding-left: 20px; }
+#season-jump a { border: 1.5px solid #3A342C; background: var(--card); color: var(--ink); font-weight: 500; }
+
+.diary-season:nth-of-type(3n+1), #season-jump a:nth-child(3n+1) { --card: #C4936A; }
+.diary-season:nth-of-type(3n+2), #season-jump a:nth-child(3n+2) { --card: #D9B352; }
+.diary-season:nth-of-type(3n), #season-jump a:nth-child(3n) { --card: #93AD72; }
+
 /* PC：ヘッダーとフッターは左右を広めに空け、言語だけ右端に離す */
 @media (min-width: 641px) {
   .top, .foot { padding-left: 8vw; padding-right: 8vw; }
   .nav { justify-content: flex-start; column-gap: clamp(20px, 3vw, 40px); font-size: 14px; }
-  .lang { margin-left: auto; overflow: hidden; border: 1.5px solid var(--yellow); border-radius: 999px; }
-  .lang button[aria-pressed="true"] { background: var(--yellow); color: var(--ink); }
+  .lang { margin-left: auto; overflow: hidden; border: 2px solid var(--ink); border-radius: 999px; background: var(--white); }
+  .lang button[aria-pressed="true"] { background: #D9B352; color: var(--ink); }
   .lang button[aria-pressed="false"]:hover { background: var(--yellow-wash); }
 }
 
@@ -276,7 +333,7 @@ a:hover { color: var(--yellow-ink); }
 @media (max-width: 640px) {
   /* スマホの言語ボタンは、切り替え先だけを出す */
   .lang button[aria-pressed="true"] { display: none; }
-  .lang button::before { content: ""; position: absolute; inset: 8px 0; border: 1.5px solid var(--yellow); border-radius: 999px; }
+  .lang button::before { content: ""; position: absolute; inset: 8px 0; border: 2px solid var(--ink); border-radius: 999px; }
   /* 英語はメニューが長いので、少し詰めて一行に収める */
   html[lang="en"] .top { padding-left: 12px; padding-right: 12px; }
   html[lang="en"] .nav { column-gap: 2px; font-size: 12px; }
