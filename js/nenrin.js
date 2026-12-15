@@ -154,7 +154,7 @@ function drawTop(entries, years) {
     counts.set(e.director, (counts.get(e.director) || 0) + 1);
   }
   document.getElementById('top-total').textContent = t('top.total', [...counts.values()].reduce((a, b) => a + b, 0));
-  const top = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  const top = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 5);
   document.getElementById('top-list').replaceChildren(...top.map(([name, n], i) => el('li', {},
     el('span', { class: 'top-rank' }, String(i + 1)),
     el('span', { class: 'top-name' }, directorLink(name)),
