@@ -1,4 +1,4 @@
-import { loadData, watchedEntries, el, svgEl, mmdd, showError } from './data.js';
+import { loadData, directorLink, joinMeta, watchedEntries, el, svgEl, mmdd, showError } from './data.js';
 import { setupI18n, t } from './i18n.js';
 
 const SIZE = 560;
@@ -113,7 +113,7 @@ function draw() {
   const note = document.getElementById('note');
   if (active) {
     note.hidden = false;
-    const parts = [el('div', {}, el('b', {}, active.title), `　${[active.director, active.dateEstimated ? t('rings.estimated', active.year) : active.date.replaceAll('-', '.')].filter(Boolean).join(' · ')}`,
+    const parts = [el('div', {}, el('b', {}, active.title), '　', joinMeta([directorLink(active.director), active.dateEstimated ? t('rings.estimated', active.year) : active.date.replaceAll('-', '.')]),
       active.cinema && cinemaNames[active.cinema] ? [' · ', el('a', { href: `kancho#${active.cinema}` }, cinemaNames[active.cinema])] : null)];
     if (active.note) parts.push(el('div', {}, active.note));
     if (active.diary) parts.push(el('a', { class: 'note-diary', href: `oboegaki#${active.anchor}` }, t('rings.readDiary')));
@@ -154,7 +154,7 @@ function drawLog(entries) {
     rows.push(el('li', { class: e.dateEstimated ? 'log-line est' : 'log-line' },
       e.dateEstimated ? null : el('span', { class: 'log-date' }, mmdd(e.dateObj)),
       el('span', { class: 'log-title' }, e.diary ? el('a', { href: `oboegaki#${e.anchor}` }, e.title) : e.title),
-      el('span', { class: 'log-meta' }, e.director ?? ''),
+      el('span', { class: 'log-meta' }, directorLink(e.director)),
     ));
   }
   document.getElementById('log-list').replaceChildren(...rows);

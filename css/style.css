@@ -352,3 +352,4 @@ a:hover { color: var(--yellow-ink); }
   .hall-list li:not(:has(.hall-date)) { grid-template-columns: minmax(0, 1fr); }
   .hall-list .hall-meta { grid-column: -2 / -1; white-space: normal; }
 }
+.director-link { color: inherit; text-decoration-style: dotted; }

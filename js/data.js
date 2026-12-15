@@ -12,7 +12,30 @@ const DATA_FILES = {
 
 const SUPPORTED_SCHEMA = 1;
 
+// 監督名 → 監督帳(kantokucho.com)のID。data/directors.json は tools/link_directors.py で生成
+let directorIds = {};
+
+export function directorLink(name) {
+  const id = name && directorIds[name];
+  if (!id) return name || '';
+  if (Array.isArray(id)) {
+    const [sep, parts] = id;
+    return parts.flatMap(([label, pid], i) => (i ? [sep, directorLink1(label, pid)] : [directorLink1(label, pid)]));
+  }
+  return directorLink1(name, id);
+}
+
+function directorLink1(name, id) {
+  return el('a', { class: 'director-link', href: `https://kantokucho.com/${lang()}/d/${id}/`, target: '_blank', rel: 'noopener' }, name);
+}
+
+// 区切り「 · 」で連結(監督名はリンクになりうるのでノード配列で返す)
+export function joinMeta(parts) {
+  return parts.filter(Boolean).flatMap((p, i) => (i ? [' · ', p] : [p]));
+}
+
 export async function loadData(names) {
+  directorIds = await fetch('data/directors.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const entries = await Promise.all(names.map(async (name) => {
     const res = await fetch(DATA_FILES[name], { cache: 'no-cache' });
     if (!res.ok) throw new Error(`${DATA_FILES[name]} を読めませんでした (${res.status})`);
@@ -33,7 +56,7 @@ export function el(tag, attrs = {}, ...children) {
     else if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
     else node.setAttribute(key, value === true ? '' : value);
   }
-  for (const child of children.flat()) {
+  for (const child of children.flat(Infinity)) {
     if (child === null || child === undefined || child === false) continue;
     node.append(child.nodeType ? child : document.createTextNode(String(child)));
   }
@@ -48,7 +71,7 @@ export function svgEl(tag, attrs = {}, ...children) {
     if (key.startsWith('on')) node.addEventListener(key.slice(2), value);
     else node.setAttribute(key, value);
   }
-  for (const child of children.flat()) {
+  for (const child of children.flat(Infinity)) {
     if (child === null || child === undefined) continue;
     node.append(child.nodeType ? child : document.createTextNode(String(child)));
   }
@@ -56,7 +79,7 @@ export function svgEl(tag, attrs = {}, ...children) {
 }
 
 export function workMeta(director, year, countries) {
-  return [director, year, (countries || []).join('/')].filter(Boolean).join(' · ');
+  return joinMeta([directorLink(director), year, (countries || []).join('/')]);
 }
 
 // 鑑賞記録を、日付順（古い順）のリストにする

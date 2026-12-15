@@ -1,4 +1,4 @@
-import { loadData, watchedEntries, el, mmdd } from './data.js';
+import { loadData, directorLink, joinMeta, watchedEntries, el, mmdd } from './data.js';
 import { setupI18n, t, lang } from './i18n.js';
 
 let log = null;
@@ -33,7 +33,7 @@ function render() {
         el('div', { class: `entry-date${e.where?.ja === '映画館' ? ' cinema' : ''}` },
           [`${e.year}.${mmdd(e.dateObj)}`, cinemaNames[e.cinema] || e.whereText].filter(Boolean).join(' · ')),
         el('span', { class: 'entry-title' }, e.title),
-        el('div', { class: 'entry-meta' }, [e.director, e.filmYear].filter(Boolean).join(' · ')),
+        el('div', { class: 'entry-meta' }, joinMeta([directorLink(e.director), e.filmYear])),
         body[0] ? el('div', { class: 'entry-preview' }, body[0]) : null,
       ),
       el('div', { class: 'entry-full' }, body.map((para) => el('p', { class: 'entry-body' }, para))),

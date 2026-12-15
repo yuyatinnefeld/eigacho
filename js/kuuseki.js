@@ -1,4 +1,4 @@
-import { loadData, el, showError } from './data.js';
+import { loadData, directorLink, joinMeta, el, showError } from './data.js';
 import { setupI18n, t, pick } from './i18n.js';
 
 let data = null;
@@ -32,7 +32,7 @@ function render() {
     el('span', { class: 'missed-date' }, dot(item.date)),
     el('span', { class: 'missed-main' },
       el('span', { class: 'missed-title' }, pick(item, 'title')),
-      el('span', { class: 'missed-meta' }, `${pick(item, 'director')} · ${item.year} · ${item.cinema}`),
+      el('span', { class: 'missed-meta' }, joinMeta([directorLink(pick(item, 'director')), item.year, item.cinema])),
       el('span', { class: 'missed-excuse' }, pick(item, 'excuse')),
       item.caughtUp ? el('span', { class: 'missed-caught' }, t('seats.caught', dot(item.caughtUp.date), pick(item.caughtUp, 'how'))) : null,
     ),

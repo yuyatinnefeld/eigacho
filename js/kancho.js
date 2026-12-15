@@ -1,4 +1,4 @@
-import { loadData, watchedEntries, el, showError } from './data.js';
+import { loadData, directorLink, watchedEntries, el, showError } from './data.js';
 import { setupI18n, t, pick } from './i18n.js';
 
 let data = null;
@@ -52,7 +52,7 @@ function render() {
     group(t('cinemas.watched'), seen.map((e) => el('li', {},
       el('span', { class: 'hall-date' }, dot(e.date)),
       el('span', { class: 'hall-title' }, e.diary ? el('a', { href: `oboegaki#${e.anchor}` }, e.title) : e.title),
-      el('span', { class: 'hall-meta' }, e.director || ''),
+      el('span', { class: 'hall-meta' }, directorLink(e.director)),
     ))),
     group(t('cinemas.upcoming'), upcoming.map((u) => el('li', {},
       el('span', { class: 'hall-title' }, u.url ? el('a', { href: u.url, target: '_blank', rel: 'noopener' }, u.title) : u.title),
