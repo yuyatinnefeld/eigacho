@@ -353,3 +353,14 @@ a:hover { color: var(--yellow-ink); }
   .hall-list .hall-meta { grid-column: -2 / -1; white-space: normal; }
 }
 .director-link { color: inherit; text-decoration-style: dotted; }
+.top-directors { margin-top: 40px; }
+.top-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top-bar h2 { margin: 0 auto 0 0; font-size: 18px; }
+.top-total { color: var(--sub); font-size: 14px; }
+.top-bar select { font: inherit; padding: 4px 10px; border: 1px solid var(--leaf); border-radius: 999px; background: var(--leaf-wash); color: var(--ink); }
+.top-bar select option { background: var(--white); color: var(--ink); }
+.top-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.top-list li { display: grid; grid-template-columns: 2em minmax(0, 1fr) auto; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--ring-line); }
+.top-rank { color: var(--sub); }
+.top-n { color: var(--ink); font-weight: 700; }
+.top-rank, .top-n { font-variant-numeric: tabular-nums; }

@@ -138,6 +138,28 @@ function draw() {
   }
 
   drawLog(entries);
+  drawTop(entries, years);
+}
+
+let topYear = '';
+
+function drawTop(entries, years) {
+  const sel = document.getElementById('top-year');
+  sel.replaceChildren(el('option', { value: '' }, t('top.all')), ...[...years].reverse().map((y) => el('option', { value: y }, String(y))));
+  sel.value = topYear;
+  sel.onchange = () => { topYear = sel.value; drawTop(entries, years); };
+  const counts = new Map();
+  for (const e of entries) {
+    if (!e.director || (topYear && String(e.year) !== topYear)) continue;
+    counts.set(e.director, (counts.get(e.director) || 0) + 1);
+  }
+  document.getElementById('top-total').textContent = t('top.total', [...counts.values()].reduce((a, b) => a + b, 0));
+  const top = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  document.getElementById('top-list').replaceChildren(...top.map(([name, n], i) => el('li', {},
+    el('span', { class: 'top-rank' }, String(i + 1)),
+    el('span', { class: 'top-name' }, directorLink(name)),
+    el('span', { class: 'top-n' }, t('top.count', n)),
+  )));
 }
 
 // ページの一番下の、閉じたままの記録。数や評価は出さない。
