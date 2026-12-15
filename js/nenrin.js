@@ -154,8 +154,7 @@ function drawLog(entries) {
     rows.push(el('li', { class: e.dateEstimated ? 'log-line est' : 'log-line' },
       e.dateEstimated ? null : el('span', { class: 'log-date' }, mmdd(e.dateObj)),
       el('span', { class: 'log-title' }, e.diary ? el('a', { href: `oboegaki#${e.anchor}` }, e.title) : e.title),
-      el('span', { class: 'log-meta' }, e.director ? `${e.director} · ` : '',
-        e.cinema && cinemaNames[e.cinema] ? el('a', { href: `kancho#${e.cinema}` }, cinemaNames[e.cinema]) : e.whereText),
+      el('span', { class: 'log-meta' }, e.director ?? ''),
     ));
   }
   document.getElementById('log-list').replaceChildren(...rows);
