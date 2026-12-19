@@ -122,6 +122,7 @@ export function watchedEntries(log) {
         dateObj,
         year: dateObj.getFullYear(),
         month: dateObj.getMonth(),
+        titleEn: item.title?.en ?? pickText(item.title),
         title: pickText(item.title),
         director: pickText(item.director),
         whereText: pickText(item.where),

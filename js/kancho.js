@@ -32,7 +32,7 @@ function group(label, rows) {
 }
 
 function render() {
-  const entries = watchedEntries(data.log);
+  const entries = watchedEntries(data.logPublic);
   const halls = data.cinemas.items.map((c) => {
     const seen = entries.filter((e) => e.cinema === c.id).reverse();
     const upcoming = upcomingAt(c);
@@ -71,6 +71,6 @@ function render() {
 
 setupI18n(() => data && render());
 
-loadData(['cinemas', 'log', 'recommendations', 'missed'])
+loadData(['cinemas', 'logPublic', 'recommendations', 'missed'])
   .then((d) => { data = d; render(); })
   .catch((e) => showError(document.getElementById('halls'), e));

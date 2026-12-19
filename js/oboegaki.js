@@ -1,4 +1,4 @@
-import { loadData, directorLink, joinMeta, watchedEntries, el, mmdd } from './data.js';
+import { loadData, directorLink, joinMeta, watchedEntries, posterUrl, el, mmdd } from './data.js';
 import { setupI18n, t, lang } from './i18n.js';
 
 let log = null;
@@ -28,13 +28,17 @@ function render() {
     }
     const body = e.diary[lang()] ?? e.diary.ja ?? [];
     // 一作ごとに折りたたむ。閉じているときは書き出しの一行だけ見せる
+    const art = el('div', { class: 'entry-art' });
+    if (e.filmYear) posterUrl(e.titleEn, e.filmYear).then((src) => { if (src) art.replaceChildren(el('img', { src, alt: '', loading: 'lazy' })); });
     nodes.push(el('details', { class: 'entry', id: e.anchor },
-      el('summary', { class: 'entry-head' },
-        el('div', { class: `entry-date${e.where?.ja === '映画館' ? ' cinema' : ''}` },
-          [`${e.year}.${mmdd(e.dateObj)}`, cinemaNames[e.cinema] || e.whereText].filter(Boolean).join(' · ')),
-        el('span', { class: 'entry-title' }, e.title),
-        el('div', { class: 'entry-meta' }, joinMeta([directorLink(e.director), e.filmYear])),
-        body[0] ? el('div', { class: 'entry-preview' }, body[0]) : null,
+      el('summary', { class: 'entry-head' }, art,
+        el('div', { class: 'entry-info' },
+          el('div', { class: `entry-date${e.where?.ja === '映画館' ? ' cinema' : ''}` },
+            [`${e.year}.${mmdd(e.dateObj)}`, cinemaNames[e.cinema] || e.whereText].filter(Boolean).join(' · ')),
+          el('span', { class: 'entry-title' }, e.title),
+          el('div', { class: 'entry-meta' }, joinMeta([directorLink(e.director), e.filmYear])),
+          body[0] ? el('div', { class: 'entry-preview' }, body[0]) : null,
+        ),
       ),
       el('div', { class: 'entry-full' }, body.map((para) => el('p', { class: 'entry-body' }, para))),
     ));
@@ -61,10 +65,10 @@ window.addEventListener('hashchange', openTarget);
 
 setupI18n(() => log && render());
 
-loadData(['log', 'cinemas'])
+loadData(['logPublic', 'cinemas'])
   .then((data) => {
     cinemaNames = Object.fromEntries(data.cinemas.items.map((c) => [c.id, c.name]));
-    log = data.log; render();
+    log = data.logPublic; render();
   })
   .catch((e) => {
     document.getElementById('diary').replaceChildren(el('p', { class: 'note-box' }, t('error', e.message)));
