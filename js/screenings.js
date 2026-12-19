@@ -1,4 +1,4 @@
-import { loadData, el, workMeta, showError } from './data.js';
+import { loadData, el, workMeta, posterUrl, showError } from './data.js';
 import { setupI18n, t, pick } from './i18n.js';
 
 let reco = null;
@@ -8,12 +8,20 @@ let lastPick = -1;
 function filmCard(item) {
   const where = pick(item, 'where');
   const url = item.url;
-  return el('article', { class: 'card' },
-    el('span', { class: 'title' }, pick(item, 'title')),
-    el('span', { class: 'meta' }, workMeta(pick(item, 'director'), item.year, item.countries)),
-    el('span', { class: 'reason' }, pick(item, 'reason')),
-    where ? el('span', { class: 'place' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener' }, where) : where) : null,
+  const art = el('div', { class: 'card-art' });
+  const card = el('article', { class: 'card' }, art,
+    el('div', { class: 'card-body' },
+      el('span', { class: 'title' }, pick(item, 'title')),
+      el('span', { class: 'meta' }, workMeta(pick(item, 'director'), item.year, item.countries)),
+      el('span', { class: 'reason' }, pick(item, 'reason')),
+      where ? el('span', { class: 'place' }, url ? el('a', { href: url, target: '_blank', rel: 'noopener' }, where) : where) : null,
+    ),
   );
+  const show = (src) => { if (src) art.replaceChildren(el('img', { src, alt: '', loading: 'lazy' })); };
+  const term = item.en?.title ?? item.title;
+  if (item.poster) show(item.poster);
+  else if (item.year) posterUrl(term, item.year).then(show);
+  return card;
 }
 
 function showTonight() {

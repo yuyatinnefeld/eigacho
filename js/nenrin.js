@@ -137,6 +137,7 @@ function draw() {
     note.replaceChildren();
   }
 
+  document.querySelector('.top-directors').hidden = logData.locked;
   drawLog(entries);
   drawTop(entries, years);
 }
@@ -188,14 +189,30 @@ function setLogOpen(open) {
   document.getElementById('log-toggle').setAttribute('aria-expanded', String(open));
 }
 
-document.getElementById('log-toggle').addEventListener('click', (ev) => {
-  setLogOpen(ev.currentTarget.getAttribute('aria-expanded') !== 'true');
+// 題名つきの記録はパスワードの奥。見たいときだけ復号して、描き直す
+async function unlock() {
+  if (!logData.locked) return true;
+  try {
+    logData = (await loadData(['log'])).log;
+  } catch {
+    return false;
+  }
+  activeKey = null;
+  draw();
+  return true;
+}
+
+document.getElementById('log-toggle').addEventListener('click', async (ev) => {
+  const btn = ev.currentTarget;
+  if (btn.getAttribute('aria-expanded') !== 'true' && !(await unlock())) return;
+  setLogOpen(btn.getAttribute('aria-expanded') !== 'true');
 });
 
 // 映画館／覚書で絞る。片方を押すともう片方は外れる。押したら記録も開く
 const filterButtons = { cinema: document.getElementById('log-cinema'), diary: document.getElementById('log-diary') };
 for (const [key, btn] of Object.entries(filterButtons)) {
-  btn.addEventListener('click', () => {
+  btn.addEventListener('click', async () => {
+    if (!(await unlock())) return;
     filter = filter === key ? null : key;
     for (const [k, b] of Object.entries(filterButtons)) b.setAttribute('aria-pressed', String(filter === k));
     if (filter) setLogOpen(true);
@@ -213,9 +230,11 @@ document.addEventListener('keydown', (ev) => {
 
 setupI18n(() => logData && draw());
 
-loadData(['log', 'cinemas'])
-  .then((data) => {
+// 題名なしの点だけで先に描く。同じタブで一度パスワードを入れていれば、そのまま開く
+loadData(['logPublic', 'cinemas'])
+  .then(async (data) => {
     cinemaNames = Object.fromEntries(data.cinemas.items.map((c) => [c.id, c.name]));
-    logData = data.log; draw();
+    logData = data.logPublic; draw();
+    try { logData = (await loadData(['log'], { silent: true })).log; draw(); } catch { /* 鍵がかかったまま */ }
   })
   .catch((e) => showError(document.getElementById('rings'), e));

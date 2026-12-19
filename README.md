@@ -19,7 +19,7 @@
 
 ```sh
 make open    # サーバーを起動してブラウザで開く
-make serve   # サーバーだけ（http://localhost:8000、PORT=8080 で変更）
+make restart # サーバーだけ（動いていれば止めて起動し直す。http://localhost:8002、PORT=8080 で変更）
 make check   # data/ のJSONが読めるか確かめる
 ```
 

@@ -136,12 +136,16 @@ a:hover { color: var(--yellow-ink); }
 
 /* 上映帳：棚。箱にせず、線で区切って並べる */
 .shelf .sub { margin: 8px 0 0; font-size: 13px; color: var(--sub); }
-.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0 28px; margin-top: 4px; }
-.card { display: flex; flex-direction: column; gap: 2px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
-.card .title { font-family: var(--serif); font-size: 17px; line-height: 1.5; }
+.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 0 32px; margin-top: 4px; }
+.card { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--hair); }
+.card-art { flex: none; width: 84px; height: 126px; border: 1px solid var(--hair); border-radius: 4px; background: var(--paper); overflow: hidden; }
+.card-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.card .title { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.4; }
 .card .meta { font-size: 13px; color: var(--sub); }
 .card .reason { margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.7; }
-.card .place { margin-top: 6px; font-size: 13px; }
+.card .place { align-self: flex-start; margin-top: auto; padding: 3px 10px; border-radius: 999px; background: var(--yellow-wash); color: var(--yellow-ink); font-size: 12px; font-weight: 500; line-height: 1.6; }
+.card .place a { color: inherit; }
 
 /* 上映帳：館帳と同じ縁と影。棚は緑・茶・黄を順に使う */
 #shelves .shelf { border: 2px solid #3A342C; border-radius: 20px; box-shadow: 5px 5px 0 #3A342C; }

@@ -16,7 +16,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return file
 
 
-port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
+port = int(sys.argv[1]) if len(sys.argv) > 1 else 8002
 handler = functools.partial(Handler, directory=ROOT)
 with http.server.ThreadingHTTPServer(('127.0.0.1', port), handler) as server:
     print(f'http://localhost:{port}/')
