@@ -35,6 +35,33 @@ export function joinMeta(parts) {
   return parts.filter(Boolean).flatMap((p, i) => (i ? [' · ', p] : [p]));
 }
 
+// 入力欄つきのダイアログ。閉じるときにフォーカスを外して、スマホのキーボードを引っ込める
+function ask(label, withInput) {
+  return new Promise((resolve) => {
+    const input = withInput ? el('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', enterkeyhint: 'go', 'aria-label': label }) : null;
+    const dlg = el('dialog', { class: 'lock' },
+      el('form', { method: 'dialog' },
+        el('p', {}, label),
+        input,
+        el('div', { class: 'lock-actions' },
+          withInput ? el('button', { type: 'button', class: 'lock-cancel', onclick: () => dlg.close('cancel') }, t('lock.back')) : null,
+          el('button', { type: 'submit', class: 'button', value: 'ok' }, 'OK'),
+        ),
+      ),
+    );
+    dlg.addEventListener('close', () => {
+      input?.blur();
+      document.activeElement?.blur();
+      const answer = dlg.returnValue === 'ok' ? (input ? input.value : '') : null;
+      dlg.remove();
+      resolve(answer);
+    });
+    document.body.append(dlg);
+    dlg.showModal();
+    input?.focus();
+  });
+}
+
 // 暗号化されたJSON(tools/encrypt-log.mjs)を、パスワードで復号する。パスワードはタブを閉じるまで覚える
 async function decryptJson(box, file, silent) {
   const unb64 = (s) => Uint8Array.from(atob(s), (ch) => ch.charCodeAt(0));
@@ -42,7 +69,7 @@ async function decryptJson(box, file, silent) {
     let pw = null;
     try { pw = sessionStorage.getItem('eigacho.pw'); } catch { /* 保存できなくても続ける */ }
     if (!pw && silent) throw new Error('locked');
-    if (!pw) pw = prompt(t('lock.prompt'));
+    if (!pw) pw = await ask(t('lock.prompt'), true);
     if (pw === null) throw new Error(`${file}: ${t('lock.cancel')}`);
     try {
       const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
@@ -53,7 +80,7 @@ async function decryptJson(box, file, silent) {
     } catch {
       try { sessionStorage.removeItem('eigacho.pw'); } catch { /* 同上 */ }
       if (silent) throw new Error('locked');
-      alert(t('lock.wrong'));
+      await ask(t('lock.wrong'), false);
       throw Object.assign(new Error(`${file}: ${t('lock.cancel')}`), { wrong: true });
     }
   }

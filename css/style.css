@@ -302,10 +302,12 @@ a:hover { color: var(--yellow-ink); }
 
 /* 館帳：トップと同じ緑・茶・黄を順に使い、館ごとにカードにする */
 #halls { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 28px; align-items: start; margin-top: 28px; }
-#halls .hall { margin-top: 0; padding: 0 20px 12px; overflow: hidden; border: 2px solid #3A342C; border-radius: 20px; background: var(--white); box-shadow: 5px 5px 0 #3A342C; }
+#halls .hall { min-width: 0; margin-top: 0; padding: 0 20px 12px; overflow: hidden; border: 2px solid #3A342C; border-radius: 20px; background: var(--white); box-shadow: 5px 5px 0 #3A342C; }
+@media (max-width: 900px) { #halls { grid-template-columns: minmax(0, 1fr); } }
 #halls .hall h2 { margin: 0 -20px 8px; padding: 14px 20px; border-bottom: 2px solid #3A342C; background: var(--card); font-weight: 600; }
 #halls .hall-area { color: var(--ink); }
-#cinema-jump a { border: 1.5px solid #3A342C; background: var(--card); color: var(--ink); font-weight: 500; }
+#cinema-jump { gap: 6px 22px; }
+#cinema-jump a { min-height: 0; padding: 4px 2px; border: 0; border-bottom: 3px solid var(--card); border-radius: 0; background: none; color: var(--ink); font-weight: 700; }
 #halls .hall:nth-child(3n+1), #cinema-jump a:nth-child(3n+1) { --card: #C4936A; }
 #halls .hall:nth-child(3n+2), #cinema-jump a:nth-child(3n+2) { --card: #D9B352; }
 #halls .hall:nth-child(3n), #cinema-jump a:nth-child(3n) { --card: #93AD72; }
@@ -392,3 +394,11 @@ a:hover { color: var(--yellow-ink); }
 .top-rank { color: var(--sub); }
 .top-n { color: var(--ink); font-weight: 700; }
 .top-rank, .top-n { font-variant-numeric: tabular-nums; }
+
+/* 合言葉の入力。ブラウザ標準の prompt はスマホでキーボードが残るので、自前の dialog にしている */
+dialog.lock { width: min(320px, calc(100vw - 32px)); padding: 20px; border: 2px solid #3A342C; border-radius: 16px; background: var(--white); color: var(--ink); box-shadow: 5px 5px 0 #3A342C; }
+dialog.lock::backdrop { background: rgba(26, 26, 26, .45); }
+dialog.lock p { margin: 0 0 14px; font-family: var(--serif); font-size: 17px; line-height: 1.6; }
+dialog.lock input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 12px; border: 1.5px solid #3A342C; border-radius: 8px; background: var(--paper); font: inherit; font-size: 16px; }
+.lock-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 14px; }
+.lock-cancel { min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--sub); font: inherit; font-size: 14px; cursor: pointer; }
