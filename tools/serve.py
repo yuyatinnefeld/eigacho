@@ -9,6 +9,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
+    def end_headers(self):
+        self.send_header('Cache-Control', 'no-cache')  # 古いJSが残って、前の挙動のままにならないように
+        super().end_headers()
+
     def translate_path(self, path):
         file = super().translate_path(path)
         if not os.path.exists(file) and os.path.isfile(file + '.html'):

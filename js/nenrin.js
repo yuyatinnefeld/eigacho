@@ -10,6 +10,7 @@ let logData = null;
 let cinemaNames = {};
 let selectedYear = null;
 let activeKey = null;
+let hideDots = false; // 合言葉を間違えたら、このページを開き直すまで家で観た点(題名が伏せてあるもの)を隠す
 let stepTo = null; // 左右キーで前後の点へ送るための入口（draw のたびに作り直す）
 // 絞り込み：null | 'cinema' | 'diary'（どちらか一つだけ）
 let filter = null;
@@ -49,7 +50,14 @@ function draw() {
   const step = (OUTER - CORE) / Math.max(years.length, 1);
   const radiusOf = (year) => CORE + (years.indexOf(year) + 1) * step;
 
-  const open = (e) => { activeKey = keyOf(e); selectedYear = e.year; draw(); };
+  // 題名が伏せてある点(家で観たもの)は、パスワードを入れたときだけ開く
+  const open = async (e) => {
+    if (logData.locked && !e.title) {
+      if (!(await unlock())) return;
+      e = watchedEntries(logData).find((x) => x.idx === e.idx);
+    }
+    activeKey = keyOf(e); selectedYear = e.year; draw();
+  };
 
   // 年輪
   const svg = svgEl('svg', {
@@ -85,7 +93,7 @@ function draw() {
   }
   // 覚書（深緑）＞映画館（緑）＞家（黄）の順に上へ。隠れないよう後から描く
   const rank = { yellow: 0, leaf: 1, green: 2 };
-  const drawOrder = visible.slice().sort((a, b) => rank[dotColor(a)] - rank[dotColor(b)]);
+  const drawOrder = (hideDots ? visible.filter((e) => e.title) : visible).slice().sort((a, b) => rank[dotColor(a)] - rank[dotColor(b)]);
   for (const e of drawOrder) {
     const a = dayAngle(e.dateObj);
     const r = radiusOf(e.year);
@@ -138,6 +146,7 @@ function draw() {
   }
 
   document.querySelector('.top-directors').hidden = logData.locked;
+  document.getElementById('log-toggle').hidden = logData.locked;
   drawLog(entries);
   drawTop(entries, years);
 }
@@ -168,7 +177,7 @@ function drawTop(entries, years) {
 function drawLog(entries) {
   const rows = [];
   let lastYear = null;
-  const shown = entries.filter(passes);
+  const shown = entries.filter((e) => passes(e) && (!logData.locked || e.title));
   for (const e of shown.slice().reverse()) {
     if (e.year !== lastYear) {
       rows.push(el('li', { class: 'log-year' }, String(e.year)));
@@ -194,7 +203,8 @@ async function unlock() {
   if (!logData.locked) return true;
   try {
     logData = (await loadData(['log'])).log;
-  } catch {
+  } catch (err) {
+    if (err.wrong) { hideDots = true; draw(); }
     return false;
   }
   activeKey = null;
@@ -204,18 +214,19 @@ async function unlock() {
 
 document.getElementById('log-toggle').addEventListener('click', async (ev) => {
   const btn = ev.currentTarget;
-  if (btn.getAttribute('aria-expanded') !== 'true' && !(await unlock())) return;
+  if (btn.getAttribute('aria-expanded') !== 'true' && !filter && !(await unlock())) return;
   setLogOpen(btn.getAttribute('aria-expanded') !== 'true');
 });
 
 // 映画館／覚書で絞る。片方を押すともう片方は外れる。押したら記録も開く
 const filterButtons = { cinema: document.getElementById('log-cinema'), diary: document.getElementById('log-diary') };
 for (const [key, btn] of Object.entries(filterButtons)) {
-  btn.addEventListener('click', async () => {
-    if (!(await unlock())) return;
+  btn.addEventListener('click', () => {
     filter = filter === key ? null : key;
     for (const [k, b] of Object.entries(filterButtons)) b.setAttribute('aria-pressed', String(filter === k));
+    // 絞り込みの一覧は公開分だけ。家で観たものも並ぶ「すべて」は、鍵が開くまで閉じる
     if (filter) setLogOpen(true);
+    else if (logData?.locked) setLogOpen(false);
     if (logData) draw();
   });
 }

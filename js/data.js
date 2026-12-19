@@ -54,6 +54,7 @@ async function decryptJson(box, file, silent) {
       try { sessionStorage.removeItem('eigacho.pw'); } catch { /* 同上 */ }
       if (silent) throw new Error('locked');
       alert(t('lock.wrong'));
+      throw Object.assign(new Error(`${file}: ${t('lock.cancel')}`), { wrong: true });
     }
   }
 }
@@ -122,6 +123,7 @@ export function watchedEntries(log) {
         dateObj,
         year: dateObj.getFullYear(),
         month: dateObj.getMonth(),
+        idx: i,
         titleEn: item.title?.en ?? pickText(item.title),
         title: pickText(item.title),
         director: pickText(item.director),
