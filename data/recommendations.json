@@ -101,6 +101,24 @@
           }
         },
         {
+          "title": "2001年宇宙の旅",
+          "director": "スタンリー・キューブリック",
+          "year": 1968,
+          "countries": [
+            "GB",
+            "US"
+          ],
+          "reason": "SF映画の金字塔。劇場で観る機会",
+          "where": "Filmwerkstatt · 1.7（木）20:00",
+          "url": "https://www.filmwerkstatt-duesseldorf.de/",
+          "en": {
+            "title": "2001: A Space Odyssey",
+            "director": "Stanley Kubrick",
+            "reason": "The landmark of science fiction, on a cinema screen",
+            "where": "Filmwerkstatt · Thu 1.7, 20:00"
+          }
+        },
+        {
           "title": "Vaterland",
           "director": "パヴェウ・パヴリコフスキ",
           "year": 2026,
@@ -148,11 +166,29 @@
           "reason": "閉鎖される市民プールを見つめた、80分のドキュメンタリー",
           "where": "Black Box · 1.9（土）19:00、Haus der Universität · 1.22（金）18:00 · 原語・英字幕",
           "url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html#numakage-public-pool",
+          "poster": "https://numakage-film.com/img/img_main_l.jpg",
           "en": {
             "title": "Numakage Public Pool",
             "director": "Shingo Ota",
             "reason": "An 80-minute documentary on a public pool facing closure",
             "where": "Black Box · Sat 1.9, 19:00; Haus der Universität · Fri 1.22, 18:00 · original with English subtitles"
+          }
+        },
+        {
+          "title": "ウエストワールド",
+          "director": "マイケル・クライトン",
+          "year": 1973,
+          "countries": [
+            "US"
+          ],
+          "reason": "暴走するアンドロイドのテーマパーク",
+          "where": "Filmwerkstatt · 1.14（木）20:00",
+          "url": "https://www.filmwerkstatt-duesseldorf.de/",
+          "en": {
+            "title": "Westworld",
+            "director": "Michael Crichton",
+            "reason": "A theme park where the androids run amok",
+            "where": "Filmwerkstatt · Thu 1.14, 20:00"
           }
         },
         {
@@ -170,6 +206,23 @@
             "reason": "Back on the big screen in the Zurück im Kino series",
             "where": "UFA-Palast · Sun 1.17, 20:15 · German dub",
             "title": "Raiders of the Lost Ark"
+          }
+        },
+        {
+          "title": "惑星ソラリス",
+          "director": "アンドレイ・タルコフスキー",
+          "year": 1972,
+          "countries": [
+            "SU"
+          ],
+          "reason": "ソ連SFの傑作。「ストーカー」と合わせて",
+          "where": "Filmwerkstatt · 1.21（木）20:00",
+          "url": "https://www.filmwerkstatt-duesseldorf.de/",
+          "en": {
+            "title": "Solaris",
+            "director": "Andrei Tarkovsky",
+            "reason": "A Soviet sci-fi masterpiece. A pair with Stalker",
+            "where": "Filmwerkstatt · Thu 1.21, 20:00"
           }
         }
       ],

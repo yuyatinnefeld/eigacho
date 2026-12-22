@@ -352,6 +352,7 @@ a:hover { color: var(--yellow-ink); }
 /* PC：ヘッダーとフッターは左右を広めに空け、言語だけ右端に離す */
 @media (min-width: 641px) {
   .top, .foot { padding-left: 8vw; padding-right: 8vw; }
+  .top { padding-left: calc(max(0px, (100vw - 1040px) / 2) + 24px); padding-right: calc(max(0px, (100vw - 1040px) / 2) + 24px); }
   .nav { justify-content: flex-start; column-gap: clamp(20px, 3vw, 40px); font-size: 14px; }
   .lang { margin-left: auto; overflow: hidden; border: 2px solid var(--ink); border-radius: 999px; background: var(--white); }
   .lang button[aria-pressed="true"] { background: #D9B352; color: var(--ink); }
