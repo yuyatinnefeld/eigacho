@@ -2,8 +2,8 @@ import { loadData, el, workMeta, posterUrl, showError } from './data.js';
 import { setupI18n, t, pick } from './i18n.js';
 
 let reco = null;
-let pool = [];
-let lastPick = -1;
+const FILMKUNST = ['Atelier', 'Bambi', 'Cinema', 'Metropol', 'VierLinden Open Air'];
+let onlyFk = true;
 
 function filmCard(item) {
   const where = pick(item, 'where');
@@ -24,26 +24,16 @@ function filmCard(item) {
   return card;
 }
 
-function showTonight() {
-  const box = document.getElementById('tonight');
-  if (lastPick < 0) {
-    box.replaceChildren(el('span', { class: 'empty' }, t('tonight.empty')));
-    return;
-  }
-  const { item, section } = pool[lastPick];
-  const where = pick(item, 'where');
-  box.replaceChildren(
-    el('div', { class: 'tonight-pick' },
-      el('span', { class: 'title' }, pick(item, 'title')),
-      el('span', { class: 'meta' }, workMeta(pick(item, 'director'), item.year, item.countries)),
-      el('span', { class: 'chip' }, pick(section, 'title')),
-    ),
-    el('div', { class: 'reason' }, `${pick(item, 'reason')}${where ? ` — ${where}` : ''}`),
-  );
-}
-
 function render() {
-  const sections = reco.sections.filter((s) => s.picks.length > 0);
+  // month 付きの棚は「今月」と「来月」だけ表示
+  const now = new Date().getMonth() + 1;
+  const shown = [now, now % 12 + 1];
+  // 上映館のある棚はFilmkunstkinosの会場だけに絞る（会場未定の「注目」棚はそのまま）
+  const isFk = (p) => FILMKUNST.some((v) => (p.where || '').includes(v));
+  const sections = reco.sections
+    .filter((s) => !s.month || shown.includes(s.month))
+    .map((s) => (!onlyFk || s.key === 'upcoming' ? s : { ...s, picks: s.picks.filter(isFk) }))
+    .filter((s) => s.picks.length > 0);
 
   document.getElementById('shelves').replaceChildren(...sections.map((s) => el('section', { class: 'shelf' },
     el('h2', { class: 'rule' }, pick(s, 'title')),
@@ -53,28 +43,14 @@ function render() {
 
   const updated = reco.updatedAt ? reco.updatedAt.replaceAll('-', '.') : '';
   document.getElementById('footnote').textContent = updated ? t('updated', updated) : '';
-
-  // 今日の一本：同じ作品が複数の列にあっても一度だけ
-  const seen = new Set();
-  pool = [];
-  for (const s of sections) {
-    for (const p of s.picks) {
-      if (seen.has(p.url || p.title)) continue;
-      seen.add(p.url || p.title);
-      pool.push({ item: p, section: s });
-    }
-  }
-  showTonight();
 }
 
-document.getElementById('pick').addEventListener('click', () => {
-  if (!pool.length) return;
-  let next = Math.floor(Math.random() * pool.length);
-  if (pool.length > 1 && next === lastPick) next = (next + 1) % pool.length;
-  lastPick = next;
-  showTonight();
+const fkBtn = document.getElementById('fk-filter');
+fkBtn.addEventListener('click', () => {
+  onlyFk = !onlyFk;
+  fkBtn.setAttribute('aria-pressed', String(onlyFk));
+  render();
 });
-
 setupI18n(() => reco && render());
 
 loadData(['recommendations'])

@@ -24,11 +24,12 @@
       "en": {
         "title": "December",
         "sub": "Special and repertory screenings"
-      }
+      },
+      "month": 12
     },
     {
-      "key": "winter",
-      "title": "1–2月",
+      "key": "jan",
+      "title": "1月",
       "sub": "特集と再上映",
       "picks": [
         {
@@ -140,6 +141,22 @@
           }
         },
         {
+          "title": "NAZA",
+          "director": "ユヴァル・アブラハム、レイチェル・ショール",
+          "year": 2026,
+          "countries": [
+            "GB"
+          ],
+          "reason": "『ノー・アザー・ランド』の監督による新作ドキュメンタリー。ヴェネチアで審査員特別賞",
+          "where": "Metropol · 1.16（土）14:00 · 上映後に解説",
+          "url": "https://filmkunstkinos.de/filme/naza-2026/",
+          "en": {
+            "director": "Yuval Abraham, Rachel Szor",
+            "reason": "New documentary from the directors of No Other Land. Special Jury Prize at Venice",
+            "where": "Metropol · Sat 1.16, 14:00 · with introduction"
+          }
+        },
+        {
           "title": "レイダース 失われたアーク《聖櫃》",
           "director": "スティーヴン・スピルバーグ",
           "year": 1981,
@@ -154,6 +171,23 @@
             "reason": "Back on the big screen in the Zurück im Kino series",
             "where": "UFA-Palast · Sun 1.17, 20:15 · German dub",
             "title": "Raiders of the Lost Ark"
+          }
+        },
+        {
+          "title": "ライトハウス",
+          "director": "ロバート・エガース",
+          "year": 2019,
+          "countries": [
+            "US"
+          ],
+          "reason": "白黒の狭い画面で、二人の灯台守が狂っていく",
+          "where": "Bambi · 1.18（月）21:00 · ロバート・パティンソン特集",
+          "url": "https://filmkunstkinos.de/filme/der-leuchtturm-2019/",
+          "en": {
+            "director": "Robert Eggers",
+            "reason": "Two lighthouse keepers lose their minds in a near-square black-and-white frame",
+            "where": "Bambi · Mon 1.18, 21:00 · Robert Pattinson series",
+            "title": "The Lighthouse"
           }
         },
         {
@@ -193,15 +227,32 @@
         }
       ],
       "en": {
-        "title": "Jan–Feb",
+        "title": "January",
         "sub": "Special and repertory screenings"
-      }
+      },
+      "month": 1
     },
     {
       "key": "spring",
-      "title": "3–6月",
+      "title": "これから",
       "sub": "特集と再上映",
       "picks": [
+        {
+          "title": "PRIMETIME",
+          "director": "ランス・オッペンハイム",
+          "year": 2026,
+          "countries": [
+            "US"
+          ],
+          "reason": "『To Catch a Predator』の司会者をパティンソンが演じる",
+          "where": "Bambi · 2.22（月）21:00 · ロバート・パティンソン特集",
+          "url": "https://filmkunstkinos.de/filme/primetime-2026/",
+          "en": {
+            "director": "Lance Oppenheim",
+            "reason": "Pattinson plays the host of To Catch a Predator",
+            "where": "Bambi · Mon 2.22, 21:00 · Robert Pattinson series"
+          }
+        },
         {
           "title": "ヤンヤン 夏の想い出",
           "director": "エドワード・ヤン",
@@ -237,6 +288,25 @@
             "title": "Blade Runner: The Final Cut"
           },
           "poster": "https://upload.wikimedia.org/wikipedia/en/9/9f/Blade_Runner_%281982_poster%29.png"
+        },
+        {
+          "title": "荒野の用心棒",
+          "director": "セルジオ・レオーネ",
+          "year": 1964,
+          "countries": [
+            "IT",
+            "ES",
+            "DE"
+          ],
+          "reason": "黒澤の『用心棒』から生まれたマカロニ・ウエスタンの原点",
+          "where": "Metropol · 4.19（月）19:00 · Klassiker im Metropol",
+          "url": "https://filmkunstkinos.de/filme/fuer-eine-handvoll-dollar-1964/",
+          "en": {
+            "director": "Sergio Leone",
+            "reason": "The spaghetti western born from Kurosawa's Yojimbo",
+            "where": "Metropol · Mon 4.19, 19:00 · Klassiker im Metropol",
+            "title": "A Fistful of Dollars"
+          }
         },
         {
           "title": "パラサイト 半地下の家族",
@@ -291,14 +361,14 @@
         }
       ],
       "en": {
-        "title": "Mar–Jun",
+        "title": "Coming up",
         "sub": "Special and repertory screenings"
       }
     },
     {
       "key": "upcoming",
-      "title": "来年の注目",
-      "sub": "2027年 · 上映館はこれから",
+      "title": "2027年の注目",
+      "sub": "上映館はこれから",
       "picks": [
         {
           "title": "Fjord",
@@ -406,8 +476,8 @@
         }
       ],
       "en": {
-        "title": "Next year",
-        "sub": "2027 · cinemas TBA"
+        "title": "2027 to watch",
+        "sub": "Cinemas TBA"
       }
     }
   ]

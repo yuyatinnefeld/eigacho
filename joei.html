@@ -33,13 +33,9 @@
     <p class="lead" data-i18n="screenings.lead">デュッセルドルフの映画館で、気になった上映を並べています。迷ったら、一本だけ。</p>
   </header>
 
-  <section class="tonight" aria-labelledby="tonight-label">
-    <div class="tonight-head">
-      <span class="label" id="tonight-label" data-i18n="tonight.label">近々の一本</span>
-    </div>
-    <div class="tonight-body" id="tonight" aria-live="polite"></div>
-    <button type="button" class="button" id="pick" data-i18n="tonight.button">ひとつ選ぶ</button>
-  </section>
+  <div class="shelf-filter">
+    <button type="button" class="log-filter" id="fk-filter" aria-pressed="true" data-i18n="filter.fk">Filmkunstkinosのみ</button>
+  </div>
 
   <div class="shelves" id="shelves"></div>
 

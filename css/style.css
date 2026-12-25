@@ -111,28 +111,13 @@ a:hover { color: var(--yellow-ink); }
   .card-name { margin-top: 60px; }
 }
 
-/* 上映帳：今日の一本。下の棚と同じ縁・影・見出し帯 */
-.tonight {
-  margin-top: 28px; display: flex; align-items: center; flex-wrap: wrap; gap: 14px 20px; overflow: hidden;
-  padding: 0 0 16px; border: 2px solid #3A342C; border-radius: 20px; background: var(--white); box-shadow: 5px 5px 0 #3A342C;
-}
-.tonight-head { flex: 1 0 100%; padding: 14px 20px; border-bottom: 2px solid #3A342C; background: #8DB86A; }
-.tonight-body { flex: 1 1 320px; min-width: 0; min-height: 52px; margin-left: 20px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
-.tonight-body .empty { font-size: 14px; color: var(--sub); }
-.tonight-pick { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; }
-.tonight-pick .title { font-family: var(--serif); font-size: 24px; font-weight: 700; line-height: 1.4; }
-.tonight-pick .meta { font-size: 13px; color: var(--sub); }
-.tonight-pick .chip { font-size: 12px; padding: 1px 10px; border-radius: 999px; background: var(--yellow-wash); color: var(--yellow-ink); font-weight: 700; }
-.tonight-body .reason { font-size: 14px; }
+/* 上映帳：絞り込み */
+.shelf-filter { margin-top: 28px; }
 .button {
   flex: none; min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px;
   background: var(--yellow); color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
 }
 .button:hover { opacity: .88; }
-.tonight .label { letter-spacing: .16em; color: var(--ink); }
-.tonight .button { min-height: 48px; margin-right: 20px; padding: 0 28px; border: 2px solid #3A342C; background: #E8BD3F; color: #1F1B16; font-size: 16px; box-shadow: 4px 4px 0 #3A342C; }
-.tonight .button:hover { opacity: 1; background: #F2D470; }
-.tonight .button:active { translate: 3px 3px; box-shadow: 1px 1px 0 #3A342C; }
 
 /* 上映帳：棚。箱にせず、線で区切って並べる */
 .shelf .sub { margin: 8px 0 0; font-size: 13px; color: var(--sub); }
@@ -376,8 +361,6 @@ a:hover { color: var(--yellow-ink); }
   html[lang="en"] .lang button { min-width: 32px; padding: 4px; }
   .log-bar { justify-content: center; }
   .picks { grid-template-columns: minmax(0, 1fr); }
-  .tonight-body { margin-right: 20px; }
-  .tonight .button { width: calc(100% - 40px); margin-left: 20px; }
   .missed-list li { grid-template-columns: 76px minmax(0, 1fr); gap: 10px; }
   .hall-list li { grid-template-columns: 76px minmax(0, 1fr); gap: 4px 10px; }
   .hall-list li:not(:has(.hall-date)) { grid-template-columns: minmax(0, 1fr); }
