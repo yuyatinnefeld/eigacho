@@ -20,59 +20,7 @@
       "key": "month",
       "title": "12月",
       "sub": "特集と再上映",
-      "picks": [
-        {
-          "title": "狼たちの午後",
-          "director": "シドニー・ルメット",
-          "year": 1975,
-          "countries": [
-            "US"
-          ],
-          "reason": "New Hollywoodの一本。行く予定",
-          "where": "Filmwerkstatt · 12.17（木）20:00 · 原語・独字幕",
-          "url": "https://www.filmwerkstatt-duesseldorf.de/dog-day-afternoon/",
-          "en": {
-            "title": "Dog Day Afternoon",
-            "director": "Sidney Lumet",
-            "reason": "A New Hollywood classic. I'm going",
-            "where": "Filmwerkstatt · Thu 12.17, 20:00 · original with German subtitles"
-          }
-        },
-        {
-          "title": "無防備都市",
-          "director": "ロベルト・ロッセリーニ",
-          "year": 1945,
-          "countries": [
-            "IT"
-          ],
-          "reason": "ネオレアリズモの出発点。22日は解説付き",
-          "where": "Black Box · 12.22（火）20:00 解説付き、12.27（日）12:00",
-          "url": "https://filmmuseum-duesseldorf.de/black-box-kino/kinoprogramm/kinoprogramm/stationen-der-filmgeschichte/roma-citta-aperta-rom-offene-stadt",
-          "en": {
-            "director": "Roberto Rossellini",
-            "reason": "Where neorealism begins. Introduced on the 22nd",
-            "where": "Black Box · Tue 12.22, 20:00 with intro; Sun 12.27, 12:00",
-            "title": "Rome, Open City"
-          }
-        },
-        {
-          "title": "ストーカー",
-          "director": "アンドレイ・タルコフスキー",
-          "year": 1979,
-          "countries": [
-            "SU"
-          ],
-          "reason": "35mmで観るタルコフスキー。163分の「ゾーン」へ",
-          "where": "Black Box · 12.27（日）15:00 · 35mm・ドイツ語吹替",
-          "url": "https://filmmuseum-duesseldorf.de/black-box-kino/kinoprogramm/kinoprogramm/liminal-spaces-grenzerfahrungen/stalker",
-          "en": {
-            "director": "Andrei Tarkovsky",
-            "reason": "Tarkovsky on 35mm. 163 minutes into the Zone",
-            "where": "Black Box · Sun 12.27, 15:00 · 35mm, German dub",
-            "title": "Stalker"
-          }
-        }
-      ],
+      "picks": [],
       "en": {
         "title": "December",
         "sub": "Special and repertory screenings"
@@ -224,6 +172,24 @@
             "reason": "A Soviet sci-fi masterpiece. A pair with Stalker",
             "where": "Filmwerkstatt · Thu 1.21, 20:00"
           }
+        },
+        {
+          "title": "TENET テネット",
+          "director": "クリストファー・ノーラン",
+          "year": 2020,
+          "countries": [
+            "US",
+            "GB"
+          ],
+          "reason": "時間が逆流する、ノーランの迷路",
+          "where": "Bambi · 1.25（月）20:00",
+          "url": "https://filmkunstkinos.de/filme/tenet-2020/",
+          "en": {
+            "title": "Tenet",
+            "director": "Christopher Nolan",
+            "reason": "Time runs backwards in Nolan's labyrinth",
+            "where": "Bambi · Mon 1.25, 20:00"
+          }
         }
       ],
       "en": {
@@ -233,7 +199,7 @@
     },
     {
       "key": "spring",
-      "title": "3–5月",
+      "title": "3–6月",
       "sub": "特集と再上映",
       "picks": [
         {
@@ -305,10 +271,27 @@
             "where": "UFA-Palast · Sun 5.9, 16:45 German dub; 20:15 original version",
             "title": "Interstellar"
           }
+        },
+        {
+          "title": "シティ・オブ・ゴッド",
+          "director": "フェルナンド・メイレレス",
+          "year": 2002,
+          "countries": [
+            "BR"
+          ],
+          "reason": "リオのスラムを駆け抜ける、疾走の群像劇",
+          "where": "Bambi · 6.1（火）19:00",
+          "url": "https://filmkunstkinos.de/filme/city-of-god-2002/",
+          "en": {
+            "title": "City of God",
+            "director": "Fernando Meirelles",
+            "reason": "A racing ensemble tale through the slums of Rio",
+            "where": "Bambi · Tue 6.1, 19:00"
+          }
         }
       ],
       "en": {
-        "title": "Mar–May",
+        "title": "Mar–Jun",
         "sub": "Special and repertory screenings"
       }
     },
